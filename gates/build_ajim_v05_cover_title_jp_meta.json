@@ -1,0 +1,31 @@
+{
+  "generated": "2026-12-30 08:39:47",
+  "jobs": {
+    "cover": {
+      "md": "Cover_Letter_AJIM_v0.5.md",
+      "md_bytes": 6042,
+      "md_sha256": "57c7bcad7ec8c728b1c355c0b0d1ae56fb1da7c63d056c752b2715026debc4a6",
+      "docx": "Cover_Letter_AJIM_v0.5.docx",
+      "docx_bytes": 38275,
+      "docx_sha256": "d8dac186f5f1a278eca9cf23af20812334e4c26c47907eb7b5d4e67d3b149054",
+      "pdf": "Cover_Letter_AJIM_v0.5.pdf",
+      "pdf_bytes": 103067,
+      "pdf_sha256": "27096c94708ebda59ba5b71ad0f92ac21c6f14a96df010720c2e9e639fb372f9",
+      "pdf_pages": 2,
+      "pdf_words": 847
+    },
+    "title": {
+      "md": "Title_Page_AJIM_v0.5.md",
+      "md_bytes": 2772,
+      "md_sha256": "dfb1b5e644fa8f89e2350d8e4ce4760e1af97ea82723fb67f9d36dad2ce880f6",
+      "docx": "Title_Page_AJIM_v0.5.docx",
+      "docx_bytes": 36968,
+      "docx_sha256": "0b7fa424f6d5bc5f32ad7b1c5c27ea25aa9bffe72d6a3f2584cd103c8a47eeb5",
+      "pdf": "Title_Page_AJIM_v0.5.pdf",
+      "pdf_bytes": 94759,
+      "pdf_sha256": "f932fce58116fc17a47ba785019ca50090c1261b269063ab5ad5c200291db5aa",
+      "pdf_pages": 1,
+      "pdf_words": 341
+    }
+  }
+}

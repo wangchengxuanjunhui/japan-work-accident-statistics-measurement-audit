@@ -1,0 +1,179 @@
+{
+  "generated": "2026-12-30 08:42:03",
+  "journal": "American Journal of Industrial Medicine (Wiley-Liss)",
+  "article_type": "Research Article",
+  "sources": {
+    "manuscript": {
+      "file": "Manuscript_draft_v0.5.md",
+      "sha256": "0cf5d02a7f59144ae90d36434dbeff728fe14072943d9e06cd08df420764ffe6"
+    },
+    "strobe": {
+      "file": "STROBE_checklist_en_v5_Japan.md",
+      "sha256": "980a38e369b016cdec659ba10a102fb1dc59750d2ec72575d94c6743217cdde3"
+    },
+    "supp": {
+      "file": "Supplementary_Tables_S1_S6_Japan_v05.md",
+      "sha256": "04767830ea0ca3a9b4ec4d9bc175ae3c0233f4de816f02238928cdb4151204dc"
+    }
+  },
+  "outputs": {
+    "manuscript": {
+      "docx": "Manuscript_v0.5_AJIM_门A校样.docx",
+      "pdf": "Manuscript_v0.5_AJIM_门A校样.pdf",
+      "docx_bytes": 1991332,
+      "pdf_bytes": 966123,
+      "docx_sha256": "c6103bc296d31b20dacfa9819a50455e5c049ac8cb7040117de92b38d2755c36",
+      "pdf_sha256": "5af01c92e83d6a2e13ea96a007236df9f6997fa779a08f1d777249eade7f5d1f",
+      "pages": 26,
+      "words": 6622,
+      "counts": {
+        "title": 1,
+        "h1": 9,
+        "p": 58,
+        "h2": 19,
+        "numitem": 24,
+        "table": 6,
+        "image": 2,
+        "reference_entries": 16
+      }
+    },
+    "strobe": {
+      "docx": "STROBE_v5_AJIM_门A校样.docx",
+      "pdf": "STROBE_v5_AJIM_门A校样.pdf",
+      "docx_bytes": 40614,
+      "pdf_bytes": 127699,
+      "docx_sha256": "792ce785cd308fd1bd8458d9337bc86b7434bb8481195ed287229289f990de7a",
+      "pdf_sha256": "d778527c0ca551058c3a0aa7d69b066d5548c8f56cf580ec3395e15a682159ee",
+      "pages": 1,
+      "words": 761,
+      "counts": {
+        "title": 1,
+        "quote": 1,
+        "table": 1,
+        "h1": 1,
+        "bullet": 6,
+        "p": 1
+      }
+    },
+    "supp": {
+      "docx": "Supplementary_Tables_S1_S6_AJIM_v05_门A校样.docx",
+      "pdf": "Supplementary_Tables_S1_S6_AJIM_v05_门A校样.pdf",
+      "docx_bytes": 51882,
+      "pdf_bytes": 314371,
+      "docx_sha256": "1aa133af4cc29af9d47c6a7a2c9dd48097a9dc761fc8dd67ee083e8ef71500b3",
+      "pdf_sha256": "b53891c06b86cfa222b829a6eba867288232b6a2a8ee74b96c499cc07b53eb3d",
+      "pages": 4,
+      "words": 1756,
+      "counts": {
+        "title": 1,
+        "quote": 1,
+        "h1": 8,
+        "table": 8,
+        "p": 8
+      }
+    }
+  },
+  "checks": {
+    "manuscript": {
+      "docx_paras": 119,
+      "docx_tables": 6,
+      "pdf_pages": 26,
+      "no_placeholder": true,
+      "docx_chars": 45164,
+      "pdf_chars": 49054,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "has_line_numbers": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 2,
+      "blinded": {
+        "identity_hits_in_main_document": [],
+        "is_blinded": true
+      },
+      "required_strings": {
+        "ajim_self_cites_in_refs": 3,
+        "repo_url_present": true,
+        "ai_disclosure_count": 2
+      },
+      "abstract_words": 249,
+      "keyword_count": 5,
+      "keywords": [
+        "Occupational injuries",
+        "Population surveillance",
+        "Official statistics",
+        "Data accuracy",
+        "Japan"
+      ],
+      "table_source_count": 6,
+      "table_docx_count": 6,
+      "table_rows_match_source": true,
+      "table_rows_expected": [
+        12,
+        2,
+        4,
+        6,
+        5,
+        11
+      ],
+      "table_rows_docx": [
+        12,
+        2,
+        4,
+        6,
+        5,
+        11
+      ],
+      "image_blocks_source": 2,
+      "reference_entries_source": 16
+    },
+    "strobe": {
+      "docx_paras": 5,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "no_placeholder": true,
+      "docx_chars": 5591,
+      "pdf_chars": 5788,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "has_line_numbers": false,
+      "manual_page_breaks": 0,
+      "embedded_media": 0
+    },
+    "supp": {
+      "docx_paras": 25,
+      "docx_tables": 8,
+      "pdf_pages": 4,
+      "no_placeholder": true,
+      "docx_chars": 14417,
+      "pdf_chars": 15566,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "has_line_numbers": false,
+      "manual_page_breaks": 0,
+      "embedded_media": 0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "line_spacing_body": 2.0,
+    "line_numbers": "continuous, left margin",
+    "margins_cm": {
+      "manuscript": 2.54,
+      "strobe_supp_landscape": 1.5
+    },
+    "tables": "three-line tables for manuscript; grid tables for STROBE and supplementary",
+    "figure_width_cm": 15.4,
+    "rule": "AJIM Research Article: structured abstract <=250 words (Background, Methods, Results, Conclusions), 5-10 keywords, AMA references, blinded main document and separate Title Page, STROBE checklist"
+  }
+}
