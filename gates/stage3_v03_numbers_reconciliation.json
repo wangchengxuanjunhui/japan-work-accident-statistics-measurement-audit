@@ -1,0 +1,1135 @@
+{
+  "generated_at": "2026-12-30",
+  "manuscript": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-日本劳动灾害统计测量审计\\Manuscript_draft_v0.3.md",
+    "bytes": 45990,
+    "sha256": "59f6c7156496537ad833aad01bd7548ef1bc2dff2f19f006cb738924a54472b1"
+  },
+  "total_checks": 187,
+  "failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "id": "A01",
+      "check": "main panel 12 rows 2014-2025",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "id": "A02",
+      "check": "published deaths vector",
+      "ok": true,
+      "detail": "[1057, 972, 928, 978, 909, 845, 802, 867, 774, 755, 746, 700]"
+    },
+    {
+      "id": "A03",
+      "check": "published injuries vector",
+      "ok": true,
+      "detail": "[119535, 116311, 117910, 120460, 127329, 125611, 131156, 149918, 132355, 135371, 135718, 135333]"
+    },
+    {
+      "id": "A04",
+      "check": "restated deaths vector",
+      "ok": true,
+      "detail": "[1057, 972, 928, 978, 909, 845, 784, 778, 774, 755, 746, 700]"
+    },
+    {
+      "id": "A05",
+      "check": "restated injuries vector",
+      "ok": true,
+      "detail": "[119535, 116311, 117910, 120460, 127329, 125611, 125115, 130586, 132355, 135371, 135718, 135333]"
+    },
+    {
+      "id": "A06",
+      "check": "COVID gaps only 2020-2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A07",
+      "check": "2020 gap 18 deaths and 6,041 injuries",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A08",
+      "check": "2021 gap 89 deaths and 19,332 injuries",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A09",
+      "check": "2020 gap pct 4.83",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A10",
+      "check": "2021 gap pct 14.80",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A11",
+      "check": "rates present 2014-2024 and blank 2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A12",
+      "check": "senninritsu vector",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A13",
+      "check": "dosuritsu vector",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A14",
+      "check": "industry panel 176 rows (16 x 11)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2015_n",
+      "check": "industry 2015 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2015_d",
+      "check": "industry 2015 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2015_i",
+      "check": "industry 2015 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2016_n",
+      "check": "industry 2016 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2016_d",
+      "check": "industry 2016 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2016_i",
+      "check": "industry 2016 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2017_n",
+      "check": "industry 2017 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2017_d",
+      "check": "industry 2017 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2017_i",
+      "check": "industry 2017 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2018_n",
+      "check": "industry 2018 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2018_d",
+      "check": "industry 2018 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2018_i",
+      "check": "industry 2018 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2019_n",
+      "check": "industry 2019 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2019_d",
+      "check": "industry 2019 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2019_i",
+      "check": "industry 2019 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2020_n",
+      "check": "industry 2020 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2020_d",
+      "check": "industry 2020 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2020_i",
+      "check": "industry 2020 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2021_n",
+      "check": "industry 2021 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2021_d",
+      "check": "industry 2021 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2021_i",
+      "check": "industry 2021 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2022_n",
+      "check": "industry 2022 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2022_d",
+      "check": "industry 2022 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2022_i",
+      "check": "industry 2022 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2023_n",
+      "check": "industry 2023 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2023_d",
+      "check": "industry 2023 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2023_i",
+      "check": "industry 2023 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2024_n",
+      "check": "industry 2024 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2024_d",
+      "check": "industry 2024 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2024_i",
+      "check": "industry 2024 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2025_n",
+      "check": "industry 2025 16 rows",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "A15_2025_d",
+      "check": "industry 2025 deaths sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A15_2025_i",
+      "check": "industry 2025 injuries sum = main restated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A16",
+      "check": "rates panel 11 rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A17",
+      "check": "implied workers 2014 = 52,489.8 and 2024 = 57,799.1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A18",
+      "check": "implied hours 2014 = 107,014.3 and 2024 = 109,706.6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A19",
+      "check": "2021 implied workers 56,289.6 -> 56,289.5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A20",
+      "check": "2020/2021 implied hours",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A21",
+      "check": "covid panel 4 rows 2022-2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A22",
+      "check": "separate COVID values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A23",
+      "check": "hypothetical totals",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A24",
+      "check": "covid pct of main",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A25",
+      "check": "hyp pct of main",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A26",
+      "check": "haken panel 5 rows 2020-2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A27",
+      "check": "haken injuries",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A28",
+      "check": "haken deaths",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A29",
+      "check": "haken workers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A30",
+      "check": "haken shares",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A31",
+      "check": "haken per 1000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A32",
+      "check": "ILOSTAT panel 5 rows 2011-2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A33",
+      "check": "ILOSTAT fatal matches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A34",
+      "check": "ILOSTAT nonfatal matches 2014-2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B01",
+      "check": "2014-2024 deaths -29.42%",
+      "ok": true,
+      "detail": "-29.422894985808895"
+    },
+    {
+      "id": "B02",
+      "check": "2014-2025 deaths -33.77%",
+      "ok": true,
+      "detail": "-33.77483443708609"
+    },
+    {
+      "id": "B03",
+      "check": "2024-2025 deaths -6.17%",
+      "ok": true,
+      "detail": "-6.166219839142091"
+    },
+    {
+      "id": "B04",
+      "check": "2014-2024 injuries +13.54%",
+      "ok": true,
+      "detail": "13.5382942234492"
+    },
+    {
+      "id": "B05",
+      "check": "2014-2025 injuries +13.22%",
+      "ok": true,
+      "detail": "13.216212824695695"
+    },
+    {
+      "id": "B06",
+      "check": "2024-2025 injuries -0.28%",
+      "ok": true,
+      "detail": "-0.2836764467498784"
+    },
+    {
+      "id": "B07",
+      "check": "2020 gap 6,041 / 125,115 = 4.83%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B08",
+      "check": "2021 gap 19,332 / 130,586 = 14.80%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B09",
+      "check": "2020 gap totals reconcile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B10",
+      "check": "2021 gap totals reconcile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B11",
+      "check": "COVID separate shares",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B12",
+      "check": "hypothetical totals = main + covid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B13",
+      "check": "hypothetical pct",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B14",
+      "check": "haken correction -462 / -6.16%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B15",
+      "check": "2024 haken share 5.19% vs 5.53%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B16",
+      "check": "haken growth 36.00% vs 44.92%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B17",
+      "check": "all injuries 2020-2024 +8.47%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B18",
+      "check": "haken workers 156->191 +22.44%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B19",
+      "check": "haken deaths share 1.88%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B20",
+      "check": "senninritsu 2014->2024 +3.11%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B21",
+      "check": "dosuritsu 2014->2024 +10.75%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B22",
+      "check": "implied workers +10.11% and hours +2.52%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B23",
+      "check": "2021 senninritsu +4.37% equals injuries +4.37%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B24",
+      "check": "2021 dosuritsu +4.66% and hours -0.28%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B25",
+      "check": "2021 published injuries +14.31% and overstatement 9.94pp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B26",
+      "check": "2020 dosuritsu +3.03% injuries -0.39% hours -3.33%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B27",
+      "check": "2020 implied workers -0.70%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B28",
+      "check": "2021 implied workers -0.00%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B29",
+      "check": "0.29 percentage points = 4.66 - 4.37",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B30",
+      "check": "healthcare 2015->2024 +76.20%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B31",
+      "check": "all injuries 2015->2024 +16.69%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B32",
+      "check": "non-healthcare 2015->2024 +10.65%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B33",
+      "check": "healthcare net share 42.04% 2015-2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B34",
+      "check": "healthcare net share 52.52% 2019-2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B35",
+      "check": "2019-2024 all injuries 135,611 or panel value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B36",
+      "check": "2019 total 125,611 and healthcare 13,559",
+      "ok": true,
+      "detail": "125611,13559"
+    },
+    {
+      "id": "B37",
+      "check": "healthcare 2019->2024 +39.15% and all +8.05%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B38",
+      "check": "healthcare shares 9.21 / 10.79 / 13.90 / 14.25 / 4.69pp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B39",
+      "check": "2025 healthcare injuries 19,291",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B40",
+      "check": "2025 healthcare deaths 18 vs 11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B41",
+      "check": "2025 construction deaths 214 -7.76% manufacturing 115 -19.01% land 80 -25.93%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B42",
+      "check": "2025 agriculture 42 +55.56% and healthcare 18 +63.64%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B43",
+      "check": "2025 injury changes -1.14 +4.94 +2.25 -4.05 -2.97 -8.91 +13.03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B44",
+      "check": "2014 tertiary 259/52,385 24.50% and 2015 tertiary 248/52,308 25.51%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B45",
+      "check": "2025 top5 death share 73.43% construction 30.57%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B46",
+      "check": "R6 2014/2015 boundary encoded in results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B47",
+      "check": "trend 2014-2025 deaths -3.46 p=2.279e-07 R2=0.938",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B48",
+      "check": "trend 2014-2025 injuries +1.50 p=1.583e-06 R2=0.909",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B49",
+      "check": "trend 2014-2024 deaths -3.49 p=2.697e-06 R2=0.922",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B50",
+      "check": "trend 2014-2024 injuries +1.59 p=6.507e-06 R2=0.906",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B51",
+      "check": "trend ex2020-21 deaths -3.40 p=5.707e-07 R2=0.962",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B52",
+      "check": "trend ex2020-21 injuries +1.50 p=1.173e-05 R2=0.920",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B53",
+      "check": "Spearman 0.903 p=0.0003 and 0.745 p=0.0133",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B54",
+      "check": "R4 top5 inj shares 71.98/71.99/72.00/72.31",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B55",
+      "check": "R4 top5 death shares 77.98/76.09/78.15/73.43",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B56",
+      "check": "R4 construction 33.64/31.10/30.57",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B57",
+      "check": "R4 manufacturing 22.69/19.66/19.49",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B58",
+      "check": "R5 correction sensitivity matches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C01",
+      "check": "Table 1 has 12 data rows",
+      "ok": true,
+      "detail": "13"
+    },
+    {
+      "id": "C01_rows",
+      "check": "Table 1 all 12 rows equal main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C02",
+      "check": "Table 2A rows equal main panel 2020-2021",
+      "ok": true,
+      "detail": "[['Year', 'Published deaths', 'Restated deaths', 'Death gap', 'Published injuries', 'Restated injuries', 'Injury gap', 'Injury gap as % of restated injuries'], ['2020', '802', '784', '18', '131,156', '125,115', '6,041', '4.83'], ['2021', '867', '778', '89', '149,918', '130,586', '19,332', '14.80']]"
+    },
+    {
+      "id": "C03",
+      "check": "Table 2B equals covid panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C04",
+      "check": "Table 3A entries",
+      "ok": true,
+      "detail": "[['Entry', 'Erroneous value', 'Corrected value', 'Change'], ['Dispatched-worker injuries 2024 (supplementary table 8)', '7,504', '7,042', '-462 (-6.16%)'], ['Dispatched-worker deaths 2024 (supplementary table 8)', '13', '14', '+1'], ['Machinery pinch injuries 2024 (main text)', '4,690', '4,692', '+2'], ['Machinery pinch year-on-year change 2024 (main text)', '218', '216', '-2'], ['Headline deaths 2024', '746', '746', '0'], ['Headline injuries 2024', '135,718', '135,718', '0']]"
+    },
+    {
+      "id": "C05",
+      "check": "Table 3B equals haken panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C06",
+      "check": "Table 4 equals rates panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C07",
+      "check": "abstract 249 words <= 250",
+      "ok": true,
+      "detail": "249"
+    },
+    {
+      "id": "C08",
+      "check": "5 keywords",
+      "ok": true,
+      "detail": "['Occupational injuries', 'Population surveillance', 'Official statistics', 'Data accuracy', 'Japan']"
+    },
+    {
+      "id": "C09",
+      "check": "4 tables",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C09b",
+      "check": "Figure legends section with two captions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C09c",
+      "check": "two figure images embedded and files exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C09d",
+      "check": "figure panels cited A-D in text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C10",
+      "check": "16 references numbered 1..16",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "id": "C11",
+      "check": "reference numbers first appearance 1..16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C11b",
+      "check": "citation first appearance ascending 1..16",
+      "ok": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]"
+    },
+    {
+      "id": "C12",
+      "check": "each reference has https URL or DOI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C13_ajim_6",
+      "check": "AJIM self-citation ref 6 present in body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C13_ajim_7",
+      "check": "AJIM self-citation ref 7 present in body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C13_ajim_8",
+      "check": "AJIM self-citation ref 8 present in body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C13",
+      "check": "AJIM self-citations 3 of 16 >= 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C14",
+      "check": "blind main file has no author name or email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C15",
+      "check": "all 121 manuscript number tokens present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "C16",
+      "check": "no 2025 rate claim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C17",
+      "check": "no causal claim word absent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C18",
+      "check": "body word counts 4,144 and 4,238 recorded",
+      "ok": true,
+      "detail": "4144,4238"
+    },
+    {
+      "id": "D01",
+      "check": "STROBE 34 item rows",
+      "ok": true,
+      "detail": "34"
+    },
+    {
+      "id": "D02",
+      "check": "STROBE Reported 33 / NA 1 / Partial 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D03",
+      "check": "STROBE summary counts stated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D04",
+      "check": "STROBE references manuscript hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D05",
+      "check": "supp S1 12 rows",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "id": "D06",
+      "check": "supp S2a and S2b 16 industries each",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D07",
+      "check": "supp S3 rates 11 rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D08",
+      "check": "supp S4a covid and S4b haken",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D09",
+      "check": "supp S5 ilostat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D10",
+      "check": "supp S6 25 source rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D11",
+      "check": "title page has corresponding email and ORCID",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12",
+      "check": "title page Research Article and running title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D13",
+      "check": "title page author contributions and COI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D14",
+      "check": "title page metrics match manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D15",
+      "check": "STROBE rows 14a, 14b, 15 cite Figures 1-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F01",
+      "check": "figure_sources.json records two figures with matching PNG/TIFF hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F02",
+      "check": "figure verification 250 checks all pass",
+      "ok": true,
+      "detail": "250"
+    },
+    {
+      "id": "F03",
+      "check": "four figure files exist, 4016 x 6360, 600 dpi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F04",
+      "check": "source CSV rows 106 and 129",
+      "ok": true,
+      "detail": "(106, 129)"
+    },
+    {
+      "id": "F05",
+      "check": "captions file has two captions and matches manifest hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F06",
+      "check": "figure captions embedded in manuscript match captions file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F07",
+      "check": "figure script registered and hash matches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F08",
+      "check": "source panels hashed (six panels plus results JSON)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F09",
+      "check": "figure source values match frozen panels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F10",
+      "check": "caption number tokens appear in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G01",
+      "check": "old-definition label removed from manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G02",
+      "check": "exact summation claim weakened",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G03",
+      "check": "2022 separate table provenance and scope caveat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G04",
+      "check": "rounding sensitivity numbers present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G05",
+      "check": "overlap claim qualified to 2014-2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G06",
+      "check": "DOI https format and 16 references",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G07",
+      "check": "corrected items enumerated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G08",
+      "check": "international and prevention translation added",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G09",
+      "check": "supplementary tables S1-S5 cited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G10",
+      "check": "accounted for 42.04% wording",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G11",
+      "check": "rule 5 contradiction fixed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G12",
+      "check": "AJIM self-citation share 3/16 = 18.75%",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

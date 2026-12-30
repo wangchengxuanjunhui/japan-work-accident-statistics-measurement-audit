@@ -1,0 +1,893 @@
+{
+  "created_at": "2026-12-30 07:20:50",
+  "n_checks": 177,
+  "n_pass": 177,
+  "n_fail": 0,
+  "checks": [
+    {
+      "id": "covid_sep_23_has_33637",
+      "pass": true,
+      "detail": "[33637, 155989, -122352]"
+    },
+    {
+      "id": "covid_sep_24_has_15196",
+      "pass": true,
+      "detail": "[15196, 33637, -18441]"
+    },
+    {
+      "id": "covid_sep_25_has_4987",
+      "pass": true,
+      "detail": "[4987, 15196, -10209]"
+    },
+    {
+      "id": "pub_deaths_2014",
+      "pass": true,
+      "detail": "1057"
+    },
+    {
+      "id": "pub_injuries_2014",
+      "pass": true,
+      "detail": "119535"
+    },
+    {
+      "id": "rest_deaths_2014",
+      "pass": true,
+      "detail": "1057"
+    },
+    {
+      "id": "rest_injuries_2014",
+      "pass": true,
+      "detail": "119535"
+    },
+    {
+      "id": "pub_deaths_2015",
+      "pass": true,
+      "detail": "972"
+    },
+    {
+      "id": "pub_injuries_2015",
+      "pass": true,
+      "detail": "116311"
+    },
+    {
+      "id": "rest_deaths_2015",
+      "pass": true,
+      "detail": "972"
+    },
+    {
+      "id": "rest_injuries_2015",
+      "pass": true,
+      "detail": "116311"
+    },
+    {
+      "id": "pub_deaths_2016",
+      "pass": true,
+      "detail": "928"
+    },
+    {
+      "id": "pub_injuries_2016",
+      "pass": true,
+      "detail": "117910"
+    },
+    {
+      "id": "rest_deaths_2016",
+      "pass": true,
+      "detail": "928"
+    },
+    {
+      "id": "rest_injuries_2016",
+      "pass": true,
+      "detail": "117910"
+    },
+    {
+      "id": "pub_deaths_2017",
+      "pass": true,
+      "detail": "978"
+    },
+    {
+      "id": "pub_injuries_2017",
+      "pass": true,
+      "detail": "120460"
+    },
+    {
+      "id": "rest_deaths_2017",
+      "pass": true,
+      "detail": "978"
+    },
+    {
+      "id": "rest_injuries_2017",
+      "pass": true,
+      "detail": "120460"
+    },
+    {
+      "id": "pub_deaths_2018",
+      "pass": true,
+      "detail": "909"
+    },
+    {
+      "id": "pub_injuries_2018",
+      "pass": true,
+      "detail": "127329"
+    },
+    {
+      "id": "rest_deaths_2018",
+      "pass": true,
+      "detail": "909"
+    },
+    {
+      "id": "rest_injuries_2018",
+      "pass": true,
+      "detail": "127329"
+    },
+    {
+      "id": "pub_deaths_2019",
+      "pass": true,
+      "detail": "845"
+    },
+    {
+      "id": "pub_injuries_2019",
+      "pass": true,
+      "detail": "125611"
+    },
+    {
+      "id": "rest_deaths_2019",
+      "pass": true,
+      "detail": "845"
+    },
+    {
+      "id": "rest_injuries_2019",
+      "pass": true,
+      "detail": "125611"
+    },
+    {
+      "id": "pub_deaths_2020",
+      "pass": true,
+      "detail": "802"
+    },
+    {
+      "id": "pub_injuries_2020",
+      "pass": true,
+      "detail": "131156"
+    },
+    {
+      "id": "rest_deaths_2020",
+      "pass": true,
+      "detail": "784"
+    },
+    {
+      "id": "rest_injuries_2020",
+      "pass": true,
+      "detail": "125115"
+    },
+    {
+      "id": "pub_deaths_2021",
+      "pass": true,
+      "detail": "867"
+    },
+    {
+      "id": "pub_injuries_2021",
+      "pass": true,
+      "detail": "149918"
+    },
+    {
+      "id": "rest_deaths_2021",
+      "pass": true,
+      "detail": "778"
+    },
+    {
+      "id": "rest_injuries_2021",
+      "pass": true,
+      "detail": "130586"
+    },
+    {
+      "id": "pub_deaths_2022",
+      "pass": true,
+      "detail": "774"
+    },
+    {
+      "id": "pub_injuries_2022",
+      "pass": true,
+      "detail": "132355"
+    },
+    {
+      "id": "rest_deaths_2022",
+      "pass": true,
+      "detail": "774"
+    },
+    {
+      "id": "rest_injuries_2022",
+      "pass": true,
+      "detail": "132355"
+    },
+    {
+      "id": "pub_deaths_2023",
+      "pass": true,
+      "detail": "755"
+    },
+    {
+      "id": "pub_injuries_2023",
+      "pass": true,
+      "detail": "135371"
+    },
+    {
+      "id": "rest_deaths_2023",
+      "pass": true,
+      "detail": "755"
+    },
+    {
+      "id": "rest_injuries_2023",
+      "pass": true,
+      "detail": "135371"
+    },
+    {
+      "id": "pub_deaths_2024",
+      "pass": true,
+      "detail": "746"
+    },
+    {
+      "id": "pub_injuries_2024",
+      "pass": true,
+      "detail": "135718"
+    },
+    {
+      "id": "rest_deaths_2024",
+      "pass": true,
+      "detail": "746"
+    },
+    {
+      "id": "rest_injuries_2024",
+      "pass": true,
+      "detail": "135718"
+    },
+    {
+      "id": "pub_deaths_2025",
+      "pass": true,
+      "detail": "700"
+    },
+    {
+      "id": "pub_injuries_2025",
+      "pass": true,
+      "detail": "135333"
+    },
+    {
+      "id": "rest_deaths_2025",
+      "pass": true,
+      "detail": "700"
+    },
+    {
+      "id": "rest_injuries_2025",
+      "pass": true,
+      "detail": "135333"
+    },
+    {
+      "id": "covid_gap_2020_18_6041",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "covid_gap_2021_89_19332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "covid_gap_only_2020_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rates_11_years_2014_2024",
+      "pass": true,
+      "detail": "([2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024])"
+    },
+    {
+      "id": "sen_2014_2024",
+      "pass": true,
+      "detail": "(2.2773, 2.2227, 2.3199, 2.3481)"
+    },
+    {
+      "id": "dos_2014_2024",
+      "pass": true,
+      "detail": "(1.117, 1.1583, 1.2123, 1.2371)"
+    },
+    {
+      "id": "rate_2025_absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_panel_rows_12",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "id": "rate_closure_sen_2014",
+      "pass": true,
+      "detail": "(119535.02154, 119535)"
+    },
+    {
+      "id": "rate_closure_dos_2014",
+      "pass": true,
+      "detail": "(119534.9731, 119535)"
+    },
+    {
+      "id": "rate_closure_sen_2015",
+      "pass": true,
+      "detail": "(116311.01887999999, 116311)"
+    },
+    {
+      "id": "rate_closure_dos_2015",
+      "pass": true,
+      "detail": "(116311.00256000001, 116311)"
+    },
+    {
+      "id": "rate_closure_sen_2016",
+      "pass": true,
+      "detail": "(117910.00583999998, 117910)"
+    },
+    {
+      "id": "rate_closure_dos_2016",
+      "pass": true,
+      "detail": "(117909.98058, 117910)"
+    },
+    {
+      "id": "rate_closure_sen_2017",
+      "pass": true,
+      "detail": "(120459.97374, 120460)"
+    },
+    {
+      "id": "rate_closure_dos_2017",
+      "pass": true,
+      "detail": "(120459.99918, 120460)"
+    },
+    {
+      "id": "rate_closure_sen_2018",
+      "pass": true,
+      "detail": "(127329.01217, 127329)"
+    },
+    {
+      "id": "rate_closure_dos_2018",
+      "pass": true,
+      "detail": "(127328.9537, 127329)"
+    },
+    {
+      "id": "rate_closure_sen_2019",
+      "pass": true,
+      "detail": "(125611.04304000002, 125611)"
+    },
+    {
+      "id": "rate_closure_dos_2019",
+      "pass": true,
+      "detail": "(125611.02554, 125611)"
+    },
+    {
+      "id": "rate_closure_sen_2020",
+      "pass": true,
+      "detail": "(125114.89392, 125115)"
+    },
+    {
+      "id": "rate_closure_dos_2020",
+      "pass": true,
+      "detail": "(125115.04863000002, 125115)"
+    },
+    {
+      "id": "rate_closure_sen_2021",
+      "pass": true,
+      "detail": "(130586.01105, 130586)"
+    },
+    {
+      "id": "rate_closure_dos_2021",
+      "pass": true,
+      "detail": "(130586.04648, 130586)"
+    },
+    {
+      "id": "rate_closure_sen_2022",
+      "pass": true,
+      "detail": "(132354.96944, 132355)"
+    },
+    {
+      "id": "rate_closure_dos_2022",
+      "pass": true,
+      "detail": "(132355.01916, 132355)"
+    },
+    {
+      "id": "rate_closure_sen_2023",
+      "pass": true,
+      "detail": "(135371.06024000002, 135371)"
+    },
+    {
+      "id": "rate_closure_dos_2023",
+      "pass": true,
+      "detail": "(135370.98822, 135371)"
+    },
+    {
+      "id": "rate_closure_sen_2024",
+      "pass": true,
+      "detail": "(135718.06671, 135718)"
+    },
+    {
+      "id": "rate_closure_dos_2024",
+      "pass": true,
+      "detail": "(135718.03486, 135718)"
+    },
+    {
+      "id": "sen_2014_2024_3.11",
+      "pass": true,
+      "detail": "3.11"
+    },
+    {
+      "id": "dos_2014_2024_10.75",
+      "pass": true,
+      "detail": "10.75"
+    },
+    {
+      "id": "inj_2014_2024_13.54",
+      "pass": true,
+      "detail": "13.54"
+    },
+    {
+      "id": "rate_rows_index_2021",
+      "pass": true,
+      "detail": "2021"
+    },
+    {
+      "id": "decomp_2021_sen_identity",
+      "pass": true,
+      "detail": "(0.042801408192378494, 0.04280140819237849)"
+    },
+    {
+      "id": "decomp_2021_dos_identity",
+      "pass": true,
+      "detail": "(0.045565968814237086, 0.04556596881423711)"
+    },
+    {
+      "id": "pub_inj_2020_2021_14.31",
+      "pass": true,
+      "detail": "14.31"
+    },
+    {
+      "id": "industry_sum_deaths_2015",
+      "pass": true,
+      "detail": "(972, 972)"
+    },
+    {
+      "id": "industry_sum_injuries_2015",
+      "pass": true,
+      "detail": "(116311, 116311)"
+    },
+    {
+      "id": "industry_rows_16_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2016",
+      "pass": true,
+      "detail": "(928, 928)"
+    },
+    {
+      "id": "industry_sum_injuries_2016",
+      "pass": true,
+      "detail": "(117910, 117910)"
+    },
+    {
+      "id": "industry_rows_16_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2017",
+      "pass": true,
+      "detail": "(978, 978)"
+    },
+    {
+      "id": "industry_sum_injuries_2017",
+      "pass": true,
+      "detail": "(120460, 120460)"
+    },
+    {
+      "id": "industry_rows_16_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2018",
+      "pass": true,
+      "detail": "(909, 909)"
+    },
+    {
+      "id": "industry_sum_injuries_2018",
+      "pass": true,
+      "detail": "(127329, 127329)"
+    },
+    {
+      "id": "industry_rows_16_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2019",
+      "pass": true,
+      "detail": "(845, 845)"
+    },
+    {
+      "id": "industry_sum_injuries_2019",
+      "pass": true,
+      "detail": "(125611, 125611)"
+    },
+    {
+      "id": "industry_rows_16_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2020",
+      "pass": true,
+      "detail": "(784, 784)"
+    },
+    {
+      "id": "industry_sum_injuries_2020",
+      "pass": true,
+      "detail": "(125115, 125115)"
+    },
+    {
+      "id": "industry_rows_16_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2021",
+      "pass": true,
+      "detail": "(778, 778)"
+    },
+    {
+      "id": "industry_sum_injuries_2021",
+      "pass": true,
+      "detail": "(130586, 130586)"
+    },
+    {
+      "id": "industry_rows_16_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2022",
+      "pass": true,
+      "detail": "(774, 774)"
+    },
+    {
+      "id": "industry_sum_injuries_2022",
+      "pass": true,
+      "detail": "(132355, 132355)"
+    },
+    {
+      "id": "industry_rows_16_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2023",
+      "pass": true,
+      "detail": "(755, 755)"
+    },
+    {
+      "id": "industry_sum_injuries_2023",
+      "pass": true,
+      "detail": "(135371, 135371)"
+    },
+    {
+      "id": "industry_rows_16_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2024",
+      "pass": true,
+      "detail": "(746, 746)"
+    },
+    {
+      "id": "industry_sum_injuries_2024",
+      "pass": true,
+      "detail": "(135718, 135718)"
+    },
+    {
+      "id": "industry_rows_16_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_sum_deaths_2025",
+      "pass": true,
+      "detail": "(700, 700)"
+    },
+    {
+      "id": "industry_sum_injuries_2025",
+      "pass": true,
+      "detail": "(135333, 135333)"
+    },
+    {
+      "id": "industry_rows_16_2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "jp14_tertiary_259_52385",
+      "pass": true,
+      "detail": "(259, 52385)"
+    },
+    {
+      "id": "jp14_no_16_industry_split",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_gap_sum_deaths_2020",
+      "pass": true,
+      "detail": "18"
+    },
+    {
+      "id": "industry_gap_sum_injuries_2020",
+      "pass": true,
+      "detail": "6041"
+    },
+    {
+      "id": "industry_gap_nonnegative_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_gap_sum_deaths_2021",
+      "pass": true,
+      "detail": "89"
+    },
+    {
+      "id": "industry_gap_sum_injuries_2021",
+      "pass": true,
+      "detail": "19332"
+    },
+    {
+      "id": "industry_gap_nonnegative_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "industry_pub_complete_2015",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2016",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2017",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2018",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2019",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2020",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2021",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2022",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2023",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2024",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "industry_pub_complete_2025",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "covid_hyp_2022_288344",
+      "pass": true,
+      "detail": "288344"
+    },
+    {
+      "id": "covid_hyp_2023_169008",
+      "pass": true,
+      "detail": "169008"
+    },
+    {
+      "id": "covid_hyp_2024_150914",
+      "pass": true,
+      "detail": "150914"
+    },
+    {
+      "id": "covid_hyp_2025_140320",
+      "pass": true,
+      "detail": "140320"
+    },
+    {
+      "id": "covid_2022_pct_117.86",
+      "pass": true,
+      "detail": "117.86"
+    },
+    {
+      "id": "haken_2024_corrected_7042",
+      "pass": true,
+      "detail": "7042"
+    },
+    {
+      "id": "haken_correction_delta_-462",
+      "pass": true,
+      "detail": "-462"
+    },
+    {
+      "id": "haken_correction_pct_-6.16",
+      "pass": true,
+      "detail": "-6.16"
+    },
+    {
+      "id": "haken_deaths_2024_14",
+      "pass": true,
+      "detail": "[8, 13, 14, 14, 14]"
+    },
+    {
+      "id": "haken_share_2024_5.19",
+      "pass": true,
+      "detail": "5.19"
+    },
+    {
+      "id": "haken_share_2024_erroneous_5.53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "haken_growth_2020_2024_36.00",
+      "pass": true,
+      "detail": "36.0"
+    },
+    {
+      "id": "haken_growth_erroneous_44.92",
+      "pass": true,
+      "detail": "44.92"
+    },
+    {
+      "id": "haken_workers_growth_22.44",
+      "pass": true,
+      "detail": "22.44"
+    },
+    {
+      "id": "all_injuries_growth_2020_2024_8.47",
+      "pass": true,
+      "detail": "8.47"
+    },
+    {
+      "id": "haken_death_share_2024_1.88",
+      "pass": true,
+      "detail": "1.88"
+    },
+    {
+      "id": "sankou_has_2011",
+      "pass": true,
+      "detail": "1,024"
+    },
+    {
+      "id": "sankou_has_2012",
+      "pass": true,
+      "detail": "1,093"
+    },
+    {
+      "id": "sankou_has_2013",
+      "pass": true,
+      "detail": "1,030"
+    },
+    {
+      "id": "ilostat_fatal_match_2011",
+      "pass": true,
+      "detail": "(1024, 1024)"
+    },
+    {
+      "id": "ilostat_fatal_match_2012",
+      "pass": true,
+      "detail": "(1093, 1093)"
+    },
+    {
+      "id": "ilostat_fatal_match_2013",
+      "pass": true,
+      "detail": "(1030, 1030)"
+    },
+    {
+      "id": "ilostat_fatal_match_2014",
+      "pass": true,
+      "detail": "(1057, 1057)"
+    },
+    {
+      "id": "ilostat_fatal_match_2015",
+      "pass": true,
+      "detail": "(972, 972)"
+    },
+    {
+      "id": "ilostat_nonfatal_match_2014",
+      "pass": true,
+      "detail": "(118478, 118478)"
+    },
+    {
+      "id": "ilostat_nonfatal_match_2015",
+      "pass": true,
+      "detail": "(115339, 115339)"
+    },
+    {
+      "id": "ilostat_rate_years_1979_1990",
+      "pass": true,
+      "detail": "[1979, 1980, 1981, 1982, 1983]"
+    },
+    {
+      "id": "R2_zero_diff_8_years",
+      "pass": true,
+      "detail": "[2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024]"
+    },
+    {
+      "id": "R2_2020_diff_18_6041",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R2_2021_diff_89_19332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R2_2014_2015_prev_equals_1057_119535",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R2_2024_2025_prev_equals_746_135718",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R3_2021_rate_sen_gt_inj",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R3_2021_rate_dos_gt_inj",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R4_hc_2021_covid_share_41.27",
+      "pass": true,
+      "detail": "41.27"
+    },
+    {
+      "id": "R4_industry_sum_2024_matches_total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R7_2023_strict_totals",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "created_at": "2026-12-30 07:08:46",
+  "files": {
+    "jp_20-kakutei.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/20-kakutei.xlsx",
+      "bytes": 102765,
+      "sha256": "300209a875b97b494d0a49807184bc7cfd354a484220a8f93f296bedecaf74f4"
+    },
+    "jp_21-16.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/21-16.xlsx",
+      "bytes": 107515,
+      "sha256": "8ddd49dbb09ba3ab72d534e4ed4393c863f2e6b9ee889a1296b3280acb123f7b"
+    },
+    "jp_22-16.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/22-16.xlsx",
+      "bytes": 103987,
+      "sha256": "833430f3526263805104b8fdbe00cc3bd6bdfd317d99ed497b2e3268b584e64b"
+    },
+    "jp_23-16.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/23-16.xlsx",
+      "bytes": 103817,
+      "sha256": "fb21247a6c2baf0bd108c566a5d6739579ee99a659094b3b06ae0549d1cb9f12"
+    },
+    "jp_24-16.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/24-16.xlsx",
+      "bytes": 94161,
+      "sha256": "c48f59787f011936ae3e6ecd1365d3690bd25079a98ea8e7b9d8c3ad18a7e5b1"
+    },
+    "jp_25-16.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/25-16.xlsx",
+      "bytes": 85178,
+      "sha256": "8fff153ec868f3e41030d797997ce24cc71b392e9df57984f42d8bd77aa3930d"
+    },
+    "jp_r6_16_sibou.xlsx": {
+      "url": "https://anzeninfo.mhlw.go.jp/user/anzen/tok/r6_16_sibou.xlsx",
+      "bytes": 259290,
+      "sha256": "51bbb0fd0f7fcce6709f1823937c395fecd690a5baa63727b7b406ad5b7a9ff8"
+    },
+    "jp_r6_16_sisyou.xlsx": {
+      "url": "https://anzeninfo.mhlw.go.jp/user/anzen/tok/r6_16_sisyou.xlsx",
+      "bytes": 344725,
+      "sha256": "57174c1b581331d7aa7dc43793a4801278365ec3683fd81e9ca18f7fd1b98652"
+    },
+    "jp_r6_senninritsu.xlsx": {
+      "url": "https://anzeninfo.mhlw.go.jp/user/anzen/tok/r6_senninritsu.xlsx",
+      "bytes": 38243,
+      "sha256": "391f67bb333c6ebacce395cecd709acbc6cce05259425827ae05f472f7420410"
+    },
+    "jp_h26-r6_dosuritsu.xlsx": {
+      "url": "https://anzeninfo.mhlw.go.jp/user/anzen/tok/h26-r6_dosuritsu.xlsx",
+      "bytes": 193217,
+      "sha256": "52b012473b8890d3068908afdd607bad987c04a0e4cb19a13641fd09fa2c82fb"
+    },
+    "jp_teisei_2024.pdf": {
+      "url": "https://www.mhlw.go.jp/content/11302000/001545622.pdf",
+      "bytes": 1337755,
+      "sha256": "67a49218d41f1faa9f39fb5b94306b3bbbbf46a69d49c932bba0bc0fe395fdf2"
+    },
+    "jp_r6_teisei_besshi.pdf": {
+      "url": "https://www.mhlw.go.jp/content/11302000/001543319.pdf",
+      "bytes": 573473,
+      "sha256": "5fe7968c0b80e32369d3fddc2d0fae4b60e91e11ff76e910098067cf135ac97d"
+    },
+    "jp_r6_sankou.pdf": {
+      "url": "https://www.mhlw.go.jp/content/11302000/001543320.pdf",
+      "bytes": 1218954,
+      "sha256": "f8dcefc98854204a819b33012e80904824fae7a47281edffa06f451af8d675bc"
+    },
+    "jp_rousai_shuukei.pdf": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/dl/rousai_shuukei.pdf",
+      "bytes": 605513,
+      "sha256": "d026f6f0a0702054a58f81053435ecccf5b84b3b3ce8dab0c7d88f349271c1e8"
+    },
+    "jp_rousai_hassei_index.html": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/",
+      "bytes": 146675,
+      "sha256": "3f69d830b2730b4897907d4ce7dc5b1a147814b64a2d951b31259b2adbc15ee7"
+    },
+    "jp_anzeninfo_r06.html": {
+      "url": "https://anzeninfo.mhlw.go.jp/user/anzen/tok/anst00_r06.html",
+      "bytes": 31600,
+      "sha256": "963d0e7a91764b5c15fe3486585d106f4aa399b2986c696241042f89d2c360de"
+    },
+    "jp_14_kakutei.xls": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/14_kakutei.xls",
+      "bytes": 168960,
+      "sha256": "0a527208fe6937d5a52ac0eee3a677670846041e5852d31250e08a468a18062b"
+    },
+    "jp_15_kakutei.xls": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/15_kakutei.xls",
+      "bytes": 210432,
+      "sha256": "087c45214756b2cd89c72d5e079503e902d05fbf38b6c84e083d24c97b07b99e"
+    },
+    "jp_16_kakutei.xls": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/16_kakutei.xls",
+      "bytes": 175616,
+      "sha256": "6a25c13337b52e4c7b6ec2a2c6f911e2194dbeb5863a6c4ae7a0f09b00c05bcf"
+    },
+    "jp_17-kakutei.xls": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/17-kakutei.xls",
+      "bytes": 176640,
+      "sha256": "40663831c72515c5c22c7ae6a8f411d422bb64c175b75c7c2c2fe7c5424bb7b7"
+    },
+    "jp_18-kakutei.xls": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/18-kakutei.xls",
+      "bytes": 188928,
+      "sha256": "55a8ffdb196db02ee1654a35c2084b68c1b29462063e58f896304c83ef42417e"
+    },
+    "jp_19-16.xlsx": {
+      "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/xls/19-16.xlsx",
+      "bytes": 96841,
+      "sha256": "19634c970bd76bcb6fd90441ee16625b09a96c46e3e874dff1da2ab07cee1fa3"
+    }
+  }
+}

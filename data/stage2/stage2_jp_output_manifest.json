@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-12-30 07:23:42",
+  "dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-日本劳动灾害统计测量审计",
+  "n_files": 19,
+  "files": {
+    "jp_covid_and_hypothetical_panel.csv": {
+      "bytes": 280,
+      "sha256": "63fe5591f328ecf78ee7704076077b128d8f21993b1d8276a7483977b6e4ffab"
+    },
+    "jp_external_ilostat_panel.csv": {
+      "bytes": 1611,
+      "sha256": "d7baf5f09b3d206ed8f93f2fbe1a13b0a721a70dbdabcbe63aee780ead256014"
+    },
+    "jp_haken_correction_panel_2020_2024.csv": {
+      "bytes": 358,
+      "sha256": "5c3723cd2864284256bd3f3770429f3c29a309a49bdfc0af98fce1ce67a315a3"
+    },
+    "jp_industry_panel_2015_2025.csv": {
+      "bytes": 14623,
+      "sha256": "890af179171f0d56d7a6ae36d3ecc16e40bfd446d450ba17ffd2eb36fbe511ad"
+    },
+    "jp_main_panel_2014_2025.csv": {
+      "bytes": 1561,
+      "sha256": "42c9b797d65dfc0a34a86ed0ca0176345338b2f328e8a7596790ff9bff4014b1"
+    },
+    "jp_rates_panel_2014_2024.csv": {
+      "bytes": 999,
+      "sha256": "537778db3085b0f5f4a344cf7ba4f8b39e604ecb221ed2342425246ba5f80194"
+    },
+    "portal_retest_stage2_jp_round_20261230_0713.json": {
+      "bytes": 3777,
+      "sha256": "7ef192e4c22601b1fa43add197c9fd28c1e6cc85ce801675ab87213766e484dd"
+    },
+    "stage2_jp_check.json": {
+      "bytes": 18586,
+      "sha256": "8ba122e9f704f254b5e366dc1ef47bd00246cfca6fb6df4e2e2dadff562c95d4"
+    },
+    "stage2_jp_gates_log.json": {
+      "bytes": 13188,
+      "sha256": "1016230ae61423db825559c593d4b198e22ca8d09394d7324f6e43830bb1d2ef"
+    },
+    "stage2_jp_results.json": {
+      "bytes": 28534,
+      "sha256": "bf2fb20da8439409f1f69a9033139fc3ddbc54fc575b4169a48344e13b9e4847"
+    },
+    "stage2_jp_source_manifest.json": {
+      "bytes": 1758,
+      "sha256": "db162edec5238dd082dd0a0fac2fae30cfd3ed4946767905d42737d8b27e58d1"
+    },
+    "stage2_jp_verify.json": {
+      "bytes": 20536,
+      "sha256": "362402fbe93b40f01d6214c40c1d8c0a81fb4980673aedb97f1d656f5066ee41"
+    },
+    "分析计划.md": {
+      "bytes": 6490,
+      "sha256": "5356f776d8fe08178dae43e943b003cd4664a6391cf9d6f36d2a7229ba69957e"
+    },
+    "创新性评估_阶段2.md": {
+      "bytes": 4341,
+      "sha256": "635a309b0a9789359c04ecc89eb3c08411794259403085d9ef11d35df33c64d5"
+    },
+    "数字对账.md": {
+      "bytes": 7704,
+      "sha256": "a3ba98622f9ef0a8a3241d85f96a2eab2975d54add8831dbded124cf24e765db"
+    },
+    "数据字典.md": {
+      "bytes": 13035,
+      "sha256": "bd71cac73ea474c780403148265b261baa6fc0c389ec399dc582f585b7b182ec"
+    },
+    "稳健性与外部对照.md": {
+      "bytes": 9606,
+      "sha256": "fe8b80f9537ea217d7c78b0221cc16d797d2299ff946b92973c1287a82b035c3"
+    },
+    "结果.md": {
+      "bytes": 11783,
+      "sha256": "82c3048c1a4bb339092f62962ddf881b42c0cb4629a2b0dc46eb9d94230b82de"
+    },
+    "阶段2判定.md": {
+      "bytes": 4895,
+      "sha256": "bbce1510162103bec1bd98380ecbe38ffb56690949879f19e9ca9fb95bd85608"
+    }
+  }
+}

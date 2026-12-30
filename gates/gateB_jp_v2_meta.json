@@ -1,0 +1,139 @@
+{
+  "deepseek": {
+    "label": "deepseek-v4-pro (DeepSeek, adversarial re-review)",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 291.0,
+    "requested_at": "2026-12-30T08:10:30",
+    "usage": {
+      "prompt_tokens": 20384,
+      "completion_tokens": 23785,
+      "total_tokens": 44169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 21874,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 20384
+    },
+    "error": null,
+    "text_file": "gateB_jp_v2_deepseek_text.txt",
+    "text_chars": 8569,
+    "text_bytes": 8718,
+    "text_sha256": "245c8c9592040ed5b20a0b195820ae56f2b2552b323b0f0b6af9d6f036c5649d",
+    "text_lines": 107,
+    "prompt_file": "gateB_jp_v2_prompt_deepseek.txt",
+    "prompt_chars": 73869,
+    "prompt_sha256": "90f6794f060657d27f7bf1d9ccd3c078915e97410200c829e28293fa91747e2c",
+    "raw_file": "gateB_jp_v2_deepseek_raw.json",
+    "raw_bytes": 9506,
+    "raw_sha256": "6127af07290f7764e30a418c278a5fe42519edefaf2a2b71d6a55a20d6d1798c"
+  },
+  "kimi": {
+    "label": "Kimi-K2.6 via SiliconFlow (Moonshot, independent re-review)",
+    "provider": "siliconflow",
+    "model": "Pro/moonshotai/Kimi-K2.6",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 492.0,
+    "requested_at": "2026-12-30T08:10:30",
+    "usage": {
+      "prompt_tokens": 20531,
+      "completion_tokens": 14228,
+      "total_tokens": 34759,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12981
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 20531
+    },
+    "error": null,
+    "text_file": "gateB_jp_v2_kimi_text.txt",
+    "text_chars": 5892,
+    "text_bytes": 5997,
+    "text_sha256": "142a592b8d9fecc5dc04e4b049ce8b0bfa8d90f19c93cd4c398d986924df9a3e",
+    "text_lines": 33,
+    "prompt_file": "gateB_jp_v2_prompt_kimi.txt",
+    "prompt_chars": 73848,
+    "prompt_sha256": "307c53acf26bff8cb6d0c3b1e80b574cce96da83197a4fd925944f32d5861301",
+    "raw_file": "gateB_jp_v2_kimi_raw.json",
+    "raw_bytes": 6693,
+    "raw_sha256": "0baa41c32ea10ba7072291744a74bdc5703c5f80cbcf3839ccb9010572907184"
+  },
+  "glm": {
+    "label": "GLM-5.3 via SiliconFlow (Zhipu, verification re-review)",
+    "provider": "siliconflow",
+    "model": "zai-org/GLM-5.3",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 936.5,
+    "requested_at": "2026-12-30T08:10:30",
+    "usage": {
+      "prompt_tokens": 21103,
+      "completion_tokens": 100521,
+      "total_tokens": 121624,
+      "completion_tokens_details": {
+        "reasoning_tokens": 96587
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 21103
+    },
+    "error": null,
+    "text_file": "gateB_jp_v2_glm_text.txt",
+    "text_chars": 13846,
+    "text_bytes": 14078,
+    "text_sha256": "be32f22c7368a423c47f75420caf164a8fc290c5b21b3eeb2c8cb01ee11c9554",
+    "text_lines": 77,
+    "prompt_file": "gateB_jp_v2_prompt_glm.txt",
+    "prompt_chars": 74484,
+    "prompt_sha256": "f9fe8cbbc5f05a6c736811a43cc58bddb39c97db174f0c1229befe1a0c66f579",
+    "raw_file": "gateB_jp_v2_glm_raw.json",
+    "raw_bytes": 14904,
+    "raw_sha256": "4204345afb036531f1353d9cdb9303253654f5b22f734af89708a1fca32ac0d3"
+  },
+  "seed": {
+    "label": "Seed-OSS-36B-Instruct via SiliconFlow (ByteDance Seed, new vendor independent)",
+    "provider": "siliconflow",
+    "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 87.9,
+    "requested_at": "2026-12-30T08:10:30",
+    "usage": {
+      "prompt_tokens": 24843,
+      "completion_tokens": 3609,
+      "total_tokens": 28452,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1871
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 24843
+    },
+    "error": null,
+    "text_file": "gateB_jp_v2_seed_text.txt",
+    "text_chars": 6517,
+    "text_bytes": 6571,
+    "text_sha256": "e6c4ba6366580495c684a00b695f27c36406698802da56d1bd65e1856219fc67",
+    "text_lines": 75,
+    "prompt_file": "gateB_jp_v2_prompt_seed.txt",
+    "prompt_chars": 74341,
+    "prompt_sha256": "6b2fe43b7d195583ea3cbd2698bf1b0f10adf7166fd06722e70aed54f8273cf0",
+    "raw_file": "gateB_jp_v2_seed_raw.json",
+    "raw_bytes": 7368,
+    "raw_sha256": "6c1b12895453764b3402e1227d4477bb516f4015a95c1c16b2872d9d719eb809"
+  }
+}

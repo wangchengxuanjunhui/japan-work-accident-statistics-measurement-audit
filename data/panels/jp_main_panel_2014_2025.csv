@@ -1,0 +1,13 @@
+﻿year,era,deaths_as_published,injuries_as_published,deaths_excluding_covid,injuries_excluding_covid,covid_death_gap,covid_injury_gap,covid_injury_pct_of_restated,deaths_yoy_pct_restated,injuries_yoy_pct_restated,deaths_index_2014,injuries_index_2014,rate_senninritsu_per_1000,rate_dosuritsu_per_million_hours,covid_scope_flag
+2014,平成26,1057,119535,1057,119535,0,0,0.0,,,100.0,100.0,2.2773,1.117,outside_covid_scope
+2015,平成27,972,116311,972,116311,0,0,0.0,-8.04,-2.7,91.96,97.3,2.1974,1.0778,outside_covid_scope
+2016,平成28,928,117910,928,117910,0,0,0.0,-4.53,1.37,87.8,98.64,2.1912,1.0801,outside_covid_scope
+2017,平成29,978,120460,978,120460,0,0,0.0,5.39,2.16,92.53,100.77,2.2026,1.0831,outside_covid_scope
+2018,平成30,909,127329,909,127329,0,0,0.0,-7.06,5.7,86.0,106.52,2.2717,1.1435,outside_covid_scope
+2019,令和元,845,125611,845,125611,0,0,0.0,-7.04,-1.35,79.94,105.08,2.2158,1.1242,outside_covid_scope
+2020,令和2,802,131156,784,125115,18,6041,4.83,-7.22,-0.39,74.17,104.67,2.2227,1.1583,as_published_includes_covid
+2021,令和3,867,149918,778,130586,89,19332,14.8,-0.77,4.37,73.6,109.24,2.3199,1.2123,as_published_includes_covid
+2022,令和4,774,132355,774,132355,0,0,0.0,-0.51,1.35,73.23,110.72,2.3224,1.2103,excludes_covid_note
+2023,令和5,755,135371,755,135371,0,0,0.0,-2.45,2.28,71.43,113.25,2.3588,1.2259,excludes_covid_note
+2024,令和6,746,135718,746,135718,0,0,0.0,-1.19,0.26,70.58,113.54,2.3481,1.2371,excludes_covid_note
+2025,令和7,700,135333,700,135333,0,0,0.0,-6.17,-0.28,66.23,113.22,,,excludes_covid_note

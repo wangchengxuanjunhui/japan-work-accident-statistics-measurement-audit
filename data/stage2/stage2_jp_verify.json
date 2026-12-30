@@ -1,0 +1,898 @@
+{
+  "created_at": "2026-12-30 07:20:55",
+  "n_checks": 178,
+  "n_pass": 178,
+  "n_fail": 0,
+  "checks": [
+    {
+      "id": "csv_main_rows_12",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "id": "csv_industry_rows_176",
+      "pass": true,
+      "detail": "176"
+    },
+    {
+      "id": "csv_rates_rows_11",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "id": "csv_covid_rows_4",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "id": "csv_haken_rows_5",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "id": "csv_external_rows_5",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "id": "indep_pub_deaths_2014",
+      "pass": true,
+      "detail": "(1057, '1057')"
+    },
+    {
+      "id": "indep_pub_injuries_2014",
+      "pass": true,
+      "detail": "(119535, '119535')"
+    },
+    {
+      "id": "indep_pub_deaths_2015",
+      "pass": true,
+      "detail": "(972, '972')"
+    },
+    {
+      "id": "indep_pub_injuries_2015",
+      "pass": true,
+      "detail": "(116311, '116311')"
+    },
+    {
+      "id": "indep_pub_deaths_2016",
+      "pass": true,
+      "detail": "(928, '928')"
+    },
+    {
+      "id": "indep_pub_injuries_2016",
+      "pass": true,
+      "detail": "(117910, '117910')"
+    },
+    {
+      "id": "indep_pub_deaths_2017",
+      "pass": true,
+      "detail": "(978, '978')"
+    },
+    {
+      "id": "indep_pub_injuries_2017",
+      "pass": true,
+      "detail": "(120460, '120460')"
+    },
+    {
+      "id": "indep_pub_deaths_2018",
+      "pass": true,
+      "detail": "(909, '909')"
+    },
+    {
+      "id": "indep_pub_injuries_2018",
+      "pass": true,
+      "detail": "(127329, '127329')"
+    },
+    {
+      "id": "indep_pub_deaths_2019",
+      "pass": true,
+      "detail": "(845, '845')"
+    },
+    {
+      "id": "indep_pub_injuries_2019",
+      "pass": true,
+      "detail": "(125611, '125611')"
+    },
+    {
+      "id": "indep_pub_deaths_2020",
+      "pass": true,
+      "detail": "(802, '802')"
+    },
+    {
+      "id": "indep_pub_injuries_2020",
+      "pass": true,
+      "detail": "(131156, '131156')"
+    },
+    {
+      "id": "indep_pub_deaths_2021",
+      "pass": true,
+      "detail": "(867, '867')"
+    },
+    {
+      "id": "indep_pub_injuries_2021",
+      "pass": true,
+      "detail": "(149918, '149918')"
+    },
+    {
+      "id": "indep_pub_deaths_2022",
+      "pass": true,
+      "detail": "(774, '774')"
+    },
+    {
+      "id": "indep_pub_injuries_2022",
+      "pass": true,
+      "detail": "(132355, '132355')"
+    },
+    {
+      "id": "indep_pub_deaths_2023",
+      "pass": true,
+      "detail": "(755, '755')"
+    },
+    {
+      "id": "indep_pub_injuries_2023",
+      "pass": true,
+      "detail": "(135371, '135371')"
+    },
+    {
+      "id": "indep_pub_deaths_2024",
+      "pass": true,
+      "detail": "(746, '746')"
+    },
+    {
+      "id": "indep_pub_injuries_2024",
+      "pass": true,
+      "detail": "(135718, '135718')"
+    },
+    {
+      "id": "indep_pub_deaths_2025",
+      "pass": true,
+      "detail": "(700, '700')"
+    },
+    {
+      "id": "indep_pub_injuries_2025",
+      "pass": true,
+      "detail": "(135333, '135333')"
+    },
+    {
+      "id": "indep_besshi_total_d_2015",
+      "pass": true,
+      "detail": "(972, '972')"
+    },
+    {
+      "id": "indep_besshi_total_i_2015",
+      "pass": true,
+      "detail": "(116311, '116311')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2015",
+      "pass": true,
+      "detail": "(160, '160')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2015",
+      "pass": true,
+      "detail": "(26391, '26391')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2015",
+      "pass": true,
+      "detail": "(327, '327')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2015",
+      "pass": true,
+      "detail": "(15584, '15584')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2015",
+      "pass": true,
+      "detail": "(8, '8')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2015",
+      "pass": true,
+      "detail": "(10708, '10708')"
+    },
+    {
+      "id": "indep_besshi_total_d_2016",
+      "pass": true,
+      "detail": "(928, '928')"
+    },
+    {
+      "id": "indep_besshi_total_i_2016",
+      "pass": true,
+      "detail": "(117910, '117910')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2016",
+      "pass": true,
+      "detail": "(177, '177')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2016",
+      "pass": true,
+      "detail": "(26454, '26454')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2016",
+      "pass": true,
+      "detail": "(294, '294')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2016",
+      "pass": true,
+      "detail": "(15058, '15058')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2016",
+      "pass": true,
+      "detail": "(13, '13')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2016",
+      "pass": true,
+      "detail": "(11513, '11513')"
+    },
+    {
+      "id": "indep_besshi_total_d_2017",
+      "pass": true,
+      "detail": "(978, '978')"
+    },
+    {
+      "id": "indep_besshi_total_i_2017",
+      "pass": true,
+      "detail": "(120460, '120460')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2017",
+      "pass": true,
+      "detail": "(160, '160')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2017",
+      "pass": true,
+      "detail": "(26674, '26674')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2017",
+      "pass": true,
+      "detail": "(323, '323')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2017",
+      "pass": true,
+      "detail": "(15129, '15129')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2017",
+      "pass": true,
+      "detail": "(6, '6')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2017",
+      "pass": true,
+      "detail": "(12106, '12106')"
+    },
+    {
+      "id": "indep_besshi_total_d_2018",
+      "pass": true,
+      "detail": "(909, '909')"
+    },
+    {
+      "id": "indep_besshi_total_i_2018",
+      "pass": true,
+      "detail": "(127329, '127329')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2018",
+      "pass": true,
+      "detail": "(183, '183')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2018",
+      "pass": true,
+      "detail": "(27842, '27842')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2018",
+      "pass": true,
+      "detail": "(309, '309')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2018",
+      "pass": true,
+      "detail": "(15374, '15374')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2018",
+      "pass": true,
+      "detail": "(13, '13')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2018",
+      "pass": true,
+      "detail": "(13208, '13208')"
+    },
+    {
+      "id": "indep_besshi_total_d_2019",
+      "pass": true,
+      "detail": "(845, '845')"
+    },
+    {
+      "id": "indep_besshi_total_i_2019",
+      "pass": true,
+      "detail": "(125611, '125611')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2019",
+      "pass": true,
+      "detail": "(141, '141')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2019",
+      "pass": true,
+      "detail": "(26873, '26873')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2019",
+      "pass": true,
+      "detail": "(269, '269')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2019",
+      "pass": true,
+      "detail": "(15183, '15183')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2019",
+      "pass": true,
+      "detail": "(11, '11')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2019",
+      "pass": true,
+      "detail": "(13559, '13559')"
+    },
+    {
+      "id": "indep_besshi_total_d_2020",
+      "pass": true,
+      "detail": "(784, '784')"
+    },
+    {
+      "id": "indep_besshi_total_i_2020",
+      "pass": true,
+      "detail": "(125115, '125115')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2020",
+      "pass": true,
+      "detail": "(134, '134')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2020",
+      "pass": true,
+      "detail": "(25330, '25330')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2020",
+      "pass": true,
+      "detail": "(256, '256')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2020",
+      "pass": true,
+      "detail": "(14790, '14790')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2020",
+      "pass": true,
+      "detail": "(8, '8')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2020",
+      "pass": true,
+      "detail": "(15708, '15708')"
+    },
+    {
+      "id": "indep_besshi_total_d_2021",
+      "pass": true,
+      "detail": "(778, '778')"
+    },
+    {
+      "id": "indep_besshi_total_i_2021",
+      "pass": true,
+      "detail": "(130586, '130586')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2021",
+      "pass": true,
+      "detail": "(131, '131')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2021",
+      "pass": true,
+      "detail": "(26424, '26424')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2021",
+      "pass": true,
+      "detail": "(278, '278')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2021",
+      "pass": true,
+      "detail": "(14926, '14926')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2021",
+      "pass": true,
+      "detail": "(12, '12')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2021",
+      "pass": true,
+      "detail": "(17121, '17121')"
+    },
+    {
+      "id": "indep_besshi_total_d_2022",
+      "pass": true,
+      "detail": "(774, '774')"
+    },
+    {
+      "id": "indep_besshi_total_i_2022",
+      "pass": true,
+      "detail": "(132355, '132355')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2022",
+      "pass": true,
+      "detail": "(140, '140')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2022",
+      "pass": true,
+      "detail": "(26694, '26694')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2022",
+      "pass": true,
+      "detail": "(281, '281')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2022",
+      "pass": true,
+      "detail": "(14539, '14539')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2022",
+      "pass": true,
+      "detail": "(8, '8')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2022",
+      "pass": true,
+      "detail": "(17237, '17237')"
+    },
+    {
+      "id": "indep_besshi_total_d_2023",
+      "pass": true,
+      "detail": "(755, '755')"
+    },
+    {
+      "id": "indep_besshi_total_i_2023",
+      "pass": true,
+      "detail": "(135371, '135371')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2023",
+      "pass": true,
+      "detail": "(138, '138')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2023",
+      "pass": true,
+      "detail": "(27194, '27194')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2023",
+      "pass": true,
+      "detail": "(223, '223')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2023",
+      "pass": true,
+      "detail": "(14414, '14414')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2023",
+      "pass": true,
+      "detail": "(12, '12')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2023",
+      "pass": true,
+      "detail": "(18786, '18786')"
+    },
+    {
+      "id": "indep_besshi_total_d_2024",
+      "pass": true,
+      "detail": "(746, '746')"
+    },
+    {
+      "id": "indep_besshi_total_i_2024",
+      "pass": true,
+      "detail": "(135718, '135718')"
+    },
+    {
+      "id": "indep_besshi_ind_d_製造業_2024",
+      "pass": true,
+      "detail": "(142, '142')"
+    },
+    {
+      "id": "indep_besshi_ind_i_製造業_2024",
+      "pass": true,
+      "detail": "(26676, '26676')"
+    },
+    {
+      "id": "indep_besshi_ind_d_建設業_2024",
+      "pass": true,
+      "detail": "(232, '232')"
+    },
+    {
+      "id": "indep_besshi_ind_i_建設業_2024",
+      "pass": true,
+      "detail": "(13849, '13849')"
+    },
+    {
+      "id": "indep_besshi_ind_d_保健衛生業_2024",
+      "pass": true,
+      "detail": "(11, '11')"
+    },
+    {
+      "id": "indep_besshi_ind_i_保健衛生業_2024",
+      "pass": true,
+      "detail": "(18867, '18867')"
+    },
+    {
+      "id": "indep_2014_tertiary_d",
+      "pass": true,
+      "detail": "[None, None, 259, 25, 282, 27, 297, 27, -23, -8]"
+    },
+    {
+      "id": "indep_2014_tertiary_i",
+      "pass": true,
+      "detail": "[None, None, None, 52385, 44, 51420, 44, 965, 2]"
+    },
+    {
+      "id": "indep_sen_2014",
+      "pass": true,
+      "detail": "(2.2773, '2.2773')"
+    },
+    {
+      "id": "indep_dos_2014",
+      "pass": true,
+      "detail": "(1.117, '1.117')"
+    },
+    {
+      "id": "indep_implied_workers_2014",
+      "pass": true,
+      "detail": "(52489.790541430644, '52489.8')"
+    },
+    {
+      "id": "indep_implied_hours_2014",
+      "pass": true,
+      "detail": "(107014.32408236347, '107014.3')"
+    },
+    {
+      "id": "indep_sen_2015",
+      "pass": true,
+      "detail": "(2.1974, '2.1974')"
+    },
+    {
+      "id": "indep_dos_2015",
+      "pass": true,
+      "detail": "(1.0778, '1.0778')"
+    },
+    {
+      "id": "indep_implied_workers_2015",
+      "pass": true,
+      "detail": "(52931.19140802767, '52931.2')"
+    },
+    {
+      "id": "indep_implied_hours_2015",
+      "pass": true,
+      "detail": "(107915.19762479124, '107915.2')"
+    },
+    {
+      "id": "indep_sen_2016",
+      "pass": true,
+      "detail": "(2.1912, '2.1912')"
+    },
+    {
+      "id": "indep_dos_2016",
+      "pass": true,
+      "detail": "(1.0801, '1.0801')"
+    },
+    {
+      "id": "indep_implied_workers_2016",
+      "pass": true,
+      "detail": "(53810.697334793724, '53810.7')"
+    },
+    {
+      "id": "indep_implied_hours_2016",
+      "pass": true,
+      "detail": "(109165.81797981668, '109165.8')"
+    },
+    {
+      "id": "indep_sen_2017",
+      "pass": true,
+      "detail": "(2.2026, '2.2026')"
+    },
+    {
+      "id": "indep_dos_2017",
+      "pass": true,
+      "detail": "(1.0831, '1.0831')"
+    },
+    {
+      "id": "indep_implied_workers_2017",
+      "pass": true,
+      "detail": "(54689.91192227368, '54689.9')"
+    },
+    {
+      "id": "indep_implied_hours_2017",
+      "pass": true,
+      "detail": "(111217.80075708615, '111217.8')"
+    },
+    {
+      "id": "indep_sen_2018",
+      "pass": true,
+      "detail": "(2.2717, '2.2717')"
+    },
+    {
+      "id": "indep_dos_2018",
+      "pass": true,
+      "detail": "(1.1435, '1.1435')"
+    },
+    {
+      "id": "indep_implied_workers_2018",
+      "pass": true,
+      "detail": "(56050.09464277853, '56050.1')"
+    },
+    {
+      "id": "indep_implied_hours_2018",
+      "pass": true,
+      "detail": "(111350.24048972453, '111350.2')"
+    },
+    {
+      "id": "indep_sen_2019",
+      "pass": true,
+      "detail": "(2.2158, '2.2158')"
+    },
+    {
+      "id": "indep_dos_2019",
+      "pass": true,
+      "detail": "(1.1242, '1.1242')"
+    },
+    {
+      "id": "indep_implied_workers_2019",
+      "pass": true,
+      "detail": "(56688.78057586424, '56688.8')"
+    },
+    {
+      "id": "indep_implied_hours_2019",
+      "pass": true,
+      "detail": "(111733.67728162248, '111733.7')"
+    },
+    {
+      "id": "indep_sen_2020",
+      "pass": true,
+      "detail": "(2.2227, '2.2227')"
+    },
+    {
+      "id": "indep_dos_2020",
+      "pass": true,
+      "detail": "(1.1583, '1.1583')"
+    },
+    {
+      "id": "indep_implied_workers_2020",
+      "pass": true,
+      "detail": "(56289.64772573896, '56289.6')"
+    },
+    {
+      "id": "indep_implied_hours_2020",
+      "pass": true,
+      "detail": "(108016.058016058, '108016.1')"
+    },
+    {
+      "id": "indep_sen_2021",
+      "pass": true,
+      "detail": "(2.3199, '2.3199')"
+    },
+    {
+      "id": "indep_dos_2021",
+      "pass": true,
+      "detail": "(1.2123, '1.2123')"
+    },
+    {
+      "id": "indep_implied_workers_2021",
+      "pass": true,
+      "detail": "(56289.49523686366, '56289.5')"
+    },
+    {
+      "id": "indep_implied_hours_2021",
+      "pass": true,
+      "detail": "(107717.56165965521, '107717.6')"
+    },
+    {
+      "id": "indep_sen_2022",
+      "pass": true,
+      "detail": "(2.3224, '2.3224')"
+    },
+    {
+      "id": "indep_dos_2022",
+      "pass": true,
+      "detail": "(1.2103, '1.2103')"
+    },
+    {
+      "id": "indep_implied_workers_2022",
+      "pass": true,
+      "detail": "(56990.61315880124, '56990.6')"
+    },
+    {
+      "id": "indep_implied_hours_2022",
+      "pass": true,
+      "detail": "(109357.18416921425, '109357.2')"
+    },
+    {
+      "id": "indep_sen_2023",
+      "pass": true,
+      "detail": "(2.3588, '2.3588')"
+    },
+    {
+      "id": "indep_dos_2023",
+      "pass": true,
+      "detail": "(1.2259, '1.2259')"
+    },
+    {
+      "id": "indep_implied_workers_2023",
+      "pass": true,
+      "detail": "(57389.77446159064, '57389.8')"
+    },
+    {
+      "id": "indep_implied_hours_2023",
+      "pass": true,
+      "detail": "(110425.80960926667, '110425.8')"
+    },
+    {
+      "id": "indep_sen_2024",
+      "pass": true,
+      "detail": "(2.3481, '2.3481')"
+    },
+    {
+      "id": "indep_dos_2024",
+      "pass": true,
+      "detail": "(1.2371, '1.2371')"
+    },
+    {
+      "id": "indep_implied_workers_2024",
+      "pass": true,
+      "detail": "(57799.071589796, '57799.1')"
+    },
+    {
+      "id": "indep_implied_hours_2024",
+      "pass": true,
+      "detail": "(109706.57182119472, '109706.6')"
+    },
+    {
+      "id": "indep_gap_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_gap_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_hyp_2022",
+      "pass": true,
+      "detail": "288344"
+    },
+    {
+      "id": "indep_hyp_2023",
+      "pass": true,
+      "detail": "169008"
+    },
+    {
+      "id": "indep_hyp_2024",
+      "pass": true,
+      "detail": "150914"
+    },
+    {
+      "id": "indep_hyp_2025",
+      "pass": true,
+      "detail": "140320"
+    },
+    {
+      "id": "indep_correction_date_2025_08_22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_haken_7042_7504",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_haken_delta_462_pct_6.16",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_main_totals_746_135718",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_haken_2024_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_haken_growth_36.00",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "indep_ilostat_fatal_2011",
+      "pass": true,
+      "detail": "1024"
+    },
+    {
+      "id": "indep_ilostat_fatal_2012",
+      "pass": true,
+      "detail": "1093"
+    },
+    {
+      "id": "indep_ilostat_fatal_2013",
+      "pass": true,
+      "detail": "1030"
+    },
+    {
+      "id": "indep_ilostat_fatal_2014",
+      "pass": true,
+      "detail": "1057"
+    },
+    {
+      "id": "indep_ilostat_fatal_2015",
+      "pass": true,
+      "detail": "972"
+    },
+    {
+      "id": "indep_ilostat_nonfatal_2014",
+      "pass": true,
+      "detail": "118478"
+    },
+    {
+      "id": "indep_ilostat_nonfatal_2015",
+      "pass": true,
+      "detail": "115339"
+    },
+    {
+      "id": "manifest_hash_INJ_FATL_SEX_MIG_NB_A",
+      "pass": true,
+      "detail": "INJ_FATL_SEX_MIG_NB_A"
+    },
+    {
+      "id": "manifest_hash_INJ_NFTL_SEX_MIG_NB_A",
+      "pass": true,
+      "detail": "INJ_NFTL_SEX_MIG_NB_A"
+    },
+    {
+      "id": "manifest_hash_INJ_FATL_SEX_MIG_RT_A",
+      "pass": true,
+      "detail": "INJ_FATL_SEX_MIG_RT_A"
+    }
+  ]
+}

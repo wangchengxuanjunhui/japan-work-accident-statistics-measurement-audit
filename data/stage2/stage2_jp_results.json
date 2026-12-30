@@ -1,0 +1,935 @@
+{
+  "created_at": "2026-12-30 07:20:50",
+  "title": "Japan MHLW work-accident statistics 2014-2025 measurement audit (stage 2)",
+  "window": "2014-2025 (H26-R7)",
+  "main_panel": [
+    {
+      "year": 2014,
+      "era": "平成26",
+      "deaths_as_published": 1057,
+      "injuries_as_published": 119535,
+      "deaths_excluding_covid": 1057,
+      "injuries_excluding_covid": 119535,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": null,
+      "injuries_yoy_pct_restated": null,
+      "deaths_index_2014": 100.0,
+      "injuries_index_2014": 100.0,
+      "rate_senninritsu_per_1000": 2.2773,
+      "rate_dosuritsu_per_million_hours": 1.117,
+      "covid_scope_flag": "outside_covid_scope"
+    },
+    {
+      "year": 2015,
+      "era": "平成27",
+      "deaths_as_published": 972,
+      "injuries_as_published": 116311,
+      "deaths_excluding_covid": 972,
+      "injuries_excluding_covid": 116311,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -8.04,
+      "injuries_yoy_pct_restated": -2.7,
+      "deaths_index_2014": 91.96,
+      "injuries_index_2014": 97.3,
+      "rate_senninritsu_per_1000": 2.1974,
+      "rate_dosuritsu_per_million_hours": 1.0778,
+      "covid_scope_flag": "outside_covid_scope"
+    },
+    {
+      "year": 2016,
+      "era": "平成28",
+      "deaths_as_published": 928,
+      "injuries_as_published": 117910,
+      "deaths_excluding_covid": 928,
+      "injuries_excluding_covid": 117910,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -4.53,
+      "injuries_yoy_pct_restated": 1.37,
+      "deaths_index_2014": 87.8,
+      "injuries_index_2014": 98.64,
+      "rate_senninritsu_per_1000": 2.1912,
+      "rate_dosuritsu_per_million_hours": 1.0801,
+      "covid_scope_flag": "outside_covid_scope"
+    },
+    {
+      "year": 2017,
+      "era": "平成29",
+      "deaths_as_published": 978,
+      "injuries_as_published": 120460,
+      "deaths_excluding_covid": 978,
+      "injuries_excluding_covid": 120460,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": 5.39,
+      "injuries_yoy_pct_restated": 2.16,
+      "deaths_index_2014": 92.53,
+      "injuries_index_2014": 100.77,
+      "rate_senninritsu_per_1000": 2.2026,
+      "rate_dosuritsu_per_million_hours": 1.0831,
+      "covid_scope_flag": "outside_covid_scope"
+    },
+    {
+      "year": 2018,
+      "era": "平成30",
+      "deaths_as_published": 909,
+      "injuries_as_published": 127329,
+      "deaths_excluding_covid": 909,
+      "injuries_excluding_covid": 127329,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -7.06,
+      "injuries_yoy_pct_restated": 5.7,
+      "deaths_index_2014": 86.0,
+      "injuries_index_2014": 106.52,
+      "rate_senninritsu_per_1000": 2.2717,
+      "rate_dosuritsu_per_million_hours": 1.1435,
+      "covid_scope_flag": "outside_covid_scope"
+    },
+    {
+      "year": 2019,
+      "era": "令和元",
+      "deaths_as_published": 845,
+      "injuries_as_published": 125611,
+      "deaths_excluding_covid": 845,
+      "injuries_excluding_covid": 125611,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -7.04,
+      "injuries_yoy_pct_restated": -1.35,
+      "deaths_index_2014": 79.94,
+      "injuries_index_2014": 105.08,
+      "rate_senninritsu_per_1000": 2.2158,
+      "rate_dosuritsu_per_million_hours": 1.1242,
+      "covid_scope_flag": "outside_covid_scope"
+    },
+    {
+      "year": 2020,
+      "era": "令和2",
+      "deaths_as_published": 802,
+      "injuries_as_published": 131156,
+      "deaths_excluding_covid": 784,
+      "injuries_excluding_covid": 125115,
+      "covid_death_gap": 18,
+      "covid_injury_gap": 6041,
+      "covid_injury_pct_of_restated": 4.83,
+      "deaths_yoy_pct_restated": -7.22,
+      "injuries_yoy_pct_restated": -0.39,
+      "deaths_index_2014": 74.17,
+      "injuries_index_2014": 104.67,
+      "rate_senninritsu_per_1000": 2.2227,
+      "rate_dosuritsu_per_million_hours": 1.1583,
+      "covid_scope_flag": "as_published_includes_covid"
+    },
+    {
+      "year": 2021,
+      "era": "令和3",
+      "deaths_as_published": 867,
+      "injuries_as_published": 149918,
+      "deaths_excluding_covid": 778,
+      "injuries_excluding_covid": 130586,
+      "covid_death_gap": 89,
+      "covid_injury_gap": 19332,
+      "covid_injury_pct_of_restated": 14.8,
+      "deaths_yoy_pct_restated": -0.77,
+      "injuries_yoy_pct_restated": 4.37,
+      "deaths_index_2014": 73.6,
+      "injuries_index_2014": 109.24,
+      "rate_senninritsu_per_1000": 2.3199,
+      "rate_dosuritsu_per_million_hours": 1.2123,
+      "covid_scope_flag": "as_published_includes_covid"
+    },
+    {
+      "year": 2022,
+      "era": "令和4",
+      "deaths_as_published": 774,
+      "injuries_as_published": 132355,
+      "deaths_excluding_covid": 774,
+      "injuries_excluding_covid": 132355,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -0.51,
+      "injuries_yoy_pct_restated": 1.35,
+      "deaths_index_2014": 73.23,
+      "injuries_index_2014": 110.72,
+      "rate_senninritsu_per_1000": 2.3224,
+      "rate_dosuritsu_per_million_hours": 1.2103,
+      "covid_scope_flag": "excludes_covid_note"
+    },
+    {
+      "year": 2023,
+      "era": "令和5",
+      "deaths_as_published": 755,
+      "injuries_as_published": 135371,
+      "deaths_excluding_covid": 755,
+      "injuries_excluding_covid": 135371,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -2.45,
+      "injuries_yoy_pct_restated": 2.28,
+      "deaths_index_2014": 71.43,
+      "injuries_index_2014": 113.25,
+      "rate_senninritsu_per_1000": 2.3588,
+      "rate_dosuritsu_per_million_hours": 1.2259,
+      "covid_scope_flag": "excludes_covid_note"
+    },
+    {
+      "year": 2024,
+      "era": "令和6",
+      "deaths_as_published": 746,
+      "injuries_as_published": 135718,
+      "deaths_excluding_covid": 746,
+      "injuries_excluding_covid": 135718,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -1.19,
+      "injuries_yoy_pct_restated": 0.26,
+      "deaths_index_2014": 70.58,
+      "injuries_index_2014": 113.54,
+      "rate_senninritsu_per_1000": 2.3481,
+      "rate_dosuritsu_per_million_hours": 1.2371,
+      "covid_scope_flag": "excludes_covid_note"
+    },
+    {
+      "year": 2025,
+      "era": "令和7",
+      "deaths_as_published": 700,
+      "injuries_as_published": 135333,
+      "deaths_excluding_covid": 700,
+      "injuries_excluding_covid": 135333,
+      "covid_death_gap": 0,
+      "covid_injury_gap": 0,
+      "covid_injury_pct_of_restated": 0.0,
+      "deaths_yoy_pct_restated": -6.17,
+      "injuries_yoy_pct_restated": -0.28,
+      "deaths_index_2014": 66.23,
+      "injuries_index_2014": 113.22,
+      "rate_senninritsu_per_1000": null,
+      "rate_dosuritsu_per_million_hours": null,
+      "covid_scope_flag": "excludes_covid_note"
+    }
+  ],
+  "rates_panel": [
+    {
+      "year": 2014,
+      "rate_senninritsu_per_1000": 2.2773,
+      "rate_dosuritsu_per_million_hours": 1.117,
+      "injuries_excluding_covid": 119535,
+      "implied_workers_thousand": 52489.8,
+      "implied_work_hours_million": 107014.3,
+      "senninritsu_yoy_pct": -0.99,
+      "dosuritsu_yoy_pct": null,
+      "injuries_yoy_pct": null,
+      "implied_workers_yoy_pct": null,
+      "implied_hours_yoy_pct": null
+    },
+    {
+      "year": 2015,
+      "rate_senninritsu_per_1000": 2.1974,
+      "rate_dosuritsu_per_million_hours": 1.0778,
+      "injuries_excluding_covid": 116311,
+      "implied_workers_thousand": 52931.2,
+      "implied_work_hours_million": 107915.2,
+      "senninritsu_yoy_pct": -3.51,
+      "dosuritsu_yoy_pct": -3.51,
+      "injuries_yoy_pct": -2.7,
+      "implied_workers_yoy_pct": 0.84,
+      "implied_hours_yoy_pct": 0.84
+    },
+    {
+      "year": 2016,
+      "rate_senninritsu_per_1000": 2.1912,
+      "rate_dosuritsu_per_million_hours": 1.0801,
+      "injuries_excluding_covid": 117910,
+      "implied_workers_thousand": 53810.7,
+      "implied_work_hours_million": 109165.8,
+      "senninritsu_yoy_pct": -0.28,
+      "dosuritsu_yoy_pct": 0.21,
+      "injuries_yoy_pct": 1.37,
+      "implied_workers_yoy_pct": 1.66,
+      "implied_hours_yoy_pct": 1.16
+    },
+    {
+      "year": 2017,
+      "rate_senninritsu_per_1000": 2.2026,
+      "rate_dosuritsu_per_million_hours": 1.0831,
+      "injuries_excluding_covid": 120460,
+      "implied_workers_thousand": 54689.9,
+      "implied_work_hours_million": 111217.8,
+      "senninritsu_yoy_pct": 0.52,
+      "dosuritsu_yoy_pct": 0.28,
+      "injuries_yoy_pct": 2.16,
+      "implied_workers_yoy_pct": 1.63,
+      "implied_hours_yoy_pct": 1.88
+    },
+    {
+      "year": 2018,
+      "rate_senninritsu_per_1000": 2.2717,
+      "rate_dosuritsu_per_million_hours": 1.1435,
+      "injuries_excluding_covid": 127329,
+      "implied_workers_thousand": 56050.1,
+      "implied_work_hours_million": 111350.2,
+      "senninritsu_yoy_pct": 3.14,
+      "dosuritsu_yoy_pct": 5.58,
+      "injuries_yoy_pct": 5.7,
+      "implied_workers_yoy_pct": 2.49,
+      "implied_hours_yoy_pct": 0.12
+    },
+    {
+      "year": 2019,
+      "rate_senninritsu_per_1000": 2.2158,
+      "rate_dosuritsu_per_million_hours": 1.1242,
+      "injuries_excluding_covid": 125611,
+      "implied_workers_thousand": 56688.8,
+      "implied_work_hours_million": 111733.7,
+      "senninritsu_yoy_pct": -2.46,
+      "dosuritsu_yoy_pct": -1.69,
+      "injuries_yoy_pct": -1.35,
+      "implied_workers_yoy_pct": 1.14,
+      "implied_hours_yoy_pct": 0.34
+    },
+    {
+      "year": 2020,
+      "rate_senninritsu_per_1000": 2.2227,
+      "rate_dosuritsu_per_million_hours": 1.1583,
+      "injuries_excluding_covid": 125115,
+      "implied_workers_thousand": 56289.6,
+      "implied_work_hours_million": 108016.1,
+      "senninritsu_yoy_pct": 0.31,
+      "dosuritsu_yoy_pct": 3.03,
+      "injuries_yoy_pct": -0.39,
+      "implied_workers_yoy_pct": -0.7,
+      "implied_hours_yoy_pct": -3.33
+    },
+    {
+      "year": 2021,
+      "rate_senninritsu_per_1000": 2.3199,
+      "rate_dosuritsu_per_million_hours": 1.2123,
+      "injuries_excluding_covid": 130586,
+      "implied_workers_thousand": 56289.5,
+      "implied_work_hours_million": 107717.6,
+      "senninritsu_yoy_pct": 4.37,
+      "dosuritsu_yoy_pct": 4.66,
+      "injuries_yoy_pct": 4.37,
+      "implied_workers_yoy_pct": -0.0,
+      "implied_hours_yoy_pct": -0.28
+    },
+    {
+      "year": 2022,
+      "rate_senninritsu_per_1000": 2.3224,
+      "rate_dosuritsu_per_million_hours": 1.2103,
+      "injuries_excluding_covid": 132355,
+      "implied_workers_thousand": 56990.6,
+      "implied_work_hours_million": 109357.2,
+      "senninritsu_yoy_pct": 0.11,
+      "dosuritsu_yoy_pct": -0.16,
+      "injuries_yoy_pct": 1.35,
+      "implied_workers_yoy_pct": 1.25,
+      "implied_hours_yoy_pct": 1.52
+    },
+    {
+      "year": 2023,
+      "rate_senninritsu_per_1000": 2.3588,
+      "rate_dosuritsu_per_million_hours": 1.2259,
+      "injuries_excluding_covid": 135371,
+      "implied_workers_thousand": 57389.8,
+      "implied_work_hours_million": 110425.8,
+      "senninritsu_yoy_pct": 1.57,
+      "dosuritsu_yoy_pct": 1.29,
+      "injuries_yoy_pct": 2.28,
+      "implied_workers_yoy_pct": 0.7,
+      "implied_hours_yoy_pct": 0.98
+    },
+    {
+      "year": 2024,
+      "rate_senninritsu_per_1000": 2.3481,
+      "rate_dosuritsu_per_million_hours": 1.2371,
+      "injuries_excluding_covid": 135718,
+      "implied_workers_thousand": 57799.1,
+      "implied_work_hours_million": 109706.6,
+      "senninritsu_yoy_pct": -0.45,
+      "dosuritsu_yoy_pct": 0.91,
+      "injuries_yoy_pct": 0.26,
+      "implied_workers_yoy_pct": 0.71,
+      "implied_hours_yoy_pct": -0.65
+    }
+  ],
+  "covid_separate_panel": [
+    {
+      "year": 2022,
+      "main_injuries_excluding_covid": 132355,
+      "covid_separate_injuries": 155989,
+      "hypothetical_including_covid": 288344,
+      "covid_pct_of_main": 117.86,
+      "hyp_pct_of_main": 217.86
+    },
+    {
+      "year": 2023,
+      "main_injuries_excluding_covid": 135371,
+      "covid_separate_injuries": 33637,
+      "hypothetical_including_covid": 169008,
+      "covid_pct_of_main": 24.85,
+      "hyp_pct_of_main": 124.85
+    },
+    {
+      "year": 2024,
+      "main_injuries_excluding_covid": 135718,
+      "covid_separate_injuries": 15196,
+      "hypothetical_including_covid": 150914,
+      "covid_pct_of_main": 11.2,
+      "hyp_pct_of_main": 111.2
+    },
+    {
+      "year": 2025,
+      "main_injuries_excluding_covid": 135333,
+      "covid_separate_injuries": 4987,
+      "hypothetical_including_covid": 140320,
+      "covid_pct_of_main": 3.68,
+      "hyp_pct_of_main": 103.68
+    }
+  ],
+  "haken_correction_panel": [
+    {
+      "year": 2020,
+      "haken_injuries": 5178,
+      "haken_deaths": 8,
+      "haken_workers_10k": 156,
+      "all_injuries_excluding_covid": 125115,
+      "haken_injury_share_pct": 4.14,
+      "haken_death_share_pct": 1.02,
+      "haken_injuries_per_worker": 3.319
+    },
+    {
+      "year": 2021,
+      "haken_injuries": 5704,
+      "haken_deaths": 13,
+      "haken_workers_10k": 169,
+      "all_injuries_excluding_covid": 130586,
+      "haken_injury_share_pct": 4.37,
+      "haken_death_share_pct": 1.67,
+      "haken_injuries_per_worker": 3.375
+    },
+    {
+      "year": 2022,
+      "haken_injuries": 6248,
+      "haken_deaths": 14,
+      "haken_workers_10k": 186,
+      "all_injuries_excluding_covid": 132355,
+      "haken_injury_share_pct": 4.72,
+      "haken_death_share_pct": 1.81,
+      "haken_injuries_per_worker": 3.359
+    },
+    {
+      "year": 2023,
+      "haken_injuries": 6892,
+      "haken_deaths": 14,
+      "haken_workers_10k": 192,
+      "all_injuries_excluding_covid": 135371,
+      "haken_injury_share_pct": 5.09,
+      "haken_death_share_pct": 1.85,
+      "haken_injuries_per_worker": 3.59
+    },
+    {
+      "year": 2024,
+      "haken_injuries": 7042,
+      "haken_deaths": 14,
+      "haken_workers_10k": 191,
+      "all_injuries_excluding_covid": 135718,
+      "haken_injury_share_pct": 5.19,
+      "haken_death_share_pct": 1.88,
+      "haken_injuries_per_worker": 3.687
+    }
+  ],
+  "external_ilostat": {
+    "japan_fatal_2011_2015": {
+      "2011": 1024,
+      "2012": 1093,
+      "2013": 1030,
+      "2014": 1057,
+      "2015": 972
+    },
+    "japan_nonfatal_2011_2015": {
+      "2011": 116934,
+      "2012": 118483,
+      "2013": 117127,
+      "2014": 118478,
+      "2015": 115339
+    },
+    "japan_fatal_rate_1979_1990": {
+      "1979": 7.94,
+      "1980": 7.58,
+      "1981": 7.21,
+      "1982": 6.53,
+      "1983": 6.15,
+      "1984": 6.18,
+      "1985": 5.97,
+      "1986": 5.3,
+      "1987": 5.3,
+      "1988": 5.63,
+      "1989": 5.18,
+      "1990": 5.29
+    },
+    "japan_2014_2015_match": true,
+    "nonfatal_match_2014_2015": true
+  },
+  "key_results": {
+    "changes": {
+      "deaths_2014_2024_pct": -29.42,
+      "deaths_2014_2025_pct": -33.77,
+      "injuries_2014_2024_pct": 13.54,
+      "injuries_2014_2025_pct": 13.22,
+      "deaths_2024_2025_pct": -6.17,
+      "injuries_2024_2025_pct": -0.28
+    },
+    "covid_gap": {
+      "2020": {
+        "deaths": 18,
+        "injuries": 6041,
+        "injuries_pct_of_restated": 4.83
+      },
+      "2021": {
+        "deaths": 89,
+        "injuries": 19332,
+        "injuries_pct_of_restated": 14.8
+      }
+    },
+    "rate_denominator": {
+      "implied_workers_2014_thousand": 52489.8,
+      "implied_workers_2024_thousand": 57799.1,
+      "implied_hours_2014_million": 107014.3,
+      "implied_hours_2024_million": 109706.6,
+      "senninritsu_2014_2024_pct": 3.11,
+      "dosuritsu_2014_2024_pct": 10.75,
+      "injuries_2014_2024_pct": 13.54,
+      "implied_workers_2014_2024_pct": 10.11,
+      "implied_hours_2014_2024_pct": 2.52
+    },
+    "series_overlap": {
+      "finding": "MHLW headline 死傷者数 (injuries, 4+ days absence) includes fatal cases; ILOSTAT non-fatal = MHLW injuries total minus deaths for 2014 and 2015 exactly.",
+      "2014": {
+        "mhlw_deaths": 1057,
+        "mhlw_injuries_total": 119535,
+        "mhlw_nonfatal_implied": 118478,
+        "ilostat_nonfatal": 118478
+      },
+      "2015": {
+        "mhlw_deaths": 972,
+        "mhlw_injuries_total": 116311,
+        "mhlw_nonfatal_implied": 115339,
+        "ilostat_nonfatal": 115339
+      }
+    }
+  },
+  "robustness": {
+    "R1_trend_2014_2024_full_deaths": {
+      "n_years": 11,
+      "slope_log_per_year": -0.03548,
+      "annual_pct": -3.49,
+      "fitted_total_pct": -29.87,
+      "p_value": 2.697e-06,
+      "r2": 0.922,
+      "range": [
+        2014,
+        2024
+      ]
+    },
+    "R1_trend_2014_2024_ex2020_21_deaths": {
+      "n_years": 9,
+      "slope_log_per_year": -0.03409,
+      "annual_pct": -3.35,
+      "fitted_total_pct": -28.89,
+      "p_value": 8.9e-06,
+      "r2": 0.949,
+      "range": [
+        2014,
+        2024
+      ]
+    },
+    "R1_trend_2014_2025_full_deaths": {
+      "n_years": 12,
+      "slope_log_per_year": -0.03521,
+      "annual_pct": -3.46,
+      "fitted_total_pct": -32.11,
+      "p_value": 2.279e-07,
+      "r2": 0.938,
+      "range": [
+        2014,
+        2025
+      ]
+    },
+    "R1_trend_2014_2025_ex2020_21_deaths": {
+      "n_years": 10,
+      "slope_log_per_year": -0.03456,
+      "annual_pct": -3.4,
+      "fitted_total_pct": -31.62,
+      "p_value": 5.707e-07,
+      "r2": 0.962,
+      "range": [
+        2014,
+        2025
+      ]
+    },
+    "R1_trend_2015_2024_full_deaths": {
+      "n_years": 10,
+      "slope_log_per_year": -0.03356,
+      "annual_pct": -3.3,
+      "fitted_total_pct": -26.07,
+      "p_value": 2.959e-05,
+      "r2": 0.899,
+      "range": [
+        2015,
+        2024
+      ]
+    },
+    "R1_trend_2015_2024_ex2020_21_deaths": {
+      "n_years": 8,
+      "slope_log_per_year": -0.03239,
+      "annual_pct": -3.19,
+      "fitted_total_pct": -25.29,
+      "p_value": 7.67e-05,
+      "r2": 0.938,
+      "range": [
+        2015,
+        2024
+      ]
+    },
+    "R1_trend_2014_2024_full_injuries": {
+      "n_years": 11,
+      "slope_log_per_year": 0.01575,
+      "annual_pct": 1.59,
+      "fitted_total_pct": 17.06,
+      "p_value": 6.507e-06,
+      "r2": 0.906,
+      "range": [
+        2014,
+        2024
+      ]
+    },
+    "R1_trend_2014_2024_ex2020_21_injuries": {
+      "n_years": 9,
+      "slope_log_per_year": 0.01591,
+      "annual_pct": 1.6,
+      "fitted_total_pct": 17.24,
+      "p_value": 4.477e-05,
+      "r2": 0.919,
+      "range": [
+        2014,
+        2024
+      ]
+    },
+    "R1_trend_2014_2025_full_injuries": {
+      "n_years": 12,
+      "slope_log_per_year": 0.01491,
+      "annual_pct": 1.5,
+      "fitted_total_pct": 17.82,
+      "p_value": 1.583e-06,
+      "r2": 0.909,
+      "range": [
+        2014,
+        2025
+      ]
+    },
+    "R1_trend_2014_2025_ex2020_21_injuries": {
+      "n_years": 10,
+      "slope_log_per_year": 0.0149,
+      "annual_pct": 1.5,
+      "fitted_total_pct": 17.81,
+      "p_value": 1.173e-05,
+      "r2": 0.92,
+      "range": [
+        2014,
+        2025
+      ]
+    },
+    "R1_trend_2015_2024_full_injuries": {
+      "n_years": 10,
+      "slope_log_per_year": 0.01756,
+      "annual_pct": 1.77,
+      "fitted_total_pct": 17.13,
+      "p_value": 4.812e-06,
+      "r2": 0.936,
+      "range": [
+        2015,
+        2024
+      ]
+    },
+    "R1_trend_2015_2024_ex2020_21_injuries": {
+      "n_years": 8,
+      "slope_log_per_year": 0.01763,
+      "annual_pct": 1.78,
+      "fitted_total_pct": 17.2,
+      "p_value": 3.986e-05,
+      "r2": 0.95,
+      "range": [
+        2015,
+        2024
+      ]
+    },
+    "R1_2019_2024_pct": {
+      "deaths_pct": -11.72,
+      "injuries_pct": 8.05
+    },
+    "R1_2014_2024_pct": {
+      "deaths_pct": -29.42,
+      "injuries_pct": 13.54
+    },
+    "R2_dual_vintage_years": {
+      "2015": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2016": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2017": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2018": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2019": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2020": {
+        "deaths_diff_pub_minus_besshi": 18,
+        "injuries_diff_pub_minus_besshi": 6041,
+        "industry_cell_differences": 22
+      },
+      "2021": {
+        "deaths_diff_pub_minus_besshi": 89,
+        "injuries_diff_pub_minus_besshi": 19332,
+        "industry_cell_differences": 26
+      },
+      "2022": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2023": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      },
+      "2024": {
+        "deaths_diff_pub_minus_besshi": 0,
+        "injuries_diff_pub_minus_besshi": 0,
+        "industry_cell_differences": 0
+      }
+    },
+    "R2_zero_diff_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2022,
+      2023,
+      2024
+    ],
+    "R3_rate_2014_2024": {
+      "senninritsu_pct": 3.11,
+      "dosuritsu_pct": 10.75,
+      "injuries_pct": 13.54,
+      "implied_workers_pct": 10.11,
+      "implied_hours_pct": 2.52
+    },
+    "R3_2021_decomposition": {
+      "senninritsu_pct": 4.37,
+      "dosuritsu_pct": 4.66,
+      "injuries_restated_pct": 4.37,
+      "injuries_as_published_pct": 14.31,
+      "implied_workers_pct": -0.0,
+      "implied_hours_pct": -0.28,
+      "dln_identity_sen": 0.0,
+      "dln_identity_dos": -0.0,
+      "as_published_excess_pp": 9.94
+    },
+    "R3_yoy_spearman": {
+      "injuries_vs_senninritsu": {
+        "rho": 0.903,
+        "p": 0.0003,
+        "n": 10
+      },
+      "injuries_vs_dosuritsu": {
+        "rho": 0.745,
+        "p": 0.0133,
+        "n": 10
+      }
+    },
+    "R4_industry_structure": {
+      "years": {
+        "2015": {
+          "top5_death_share_pct": 77.98,
+          "top1_death_share_pct": 33.64,
+          "top5_injury_share_pct": 71.98,
+          "top1_injury_share_pct": 22.69,
+          "healthcare_death_share_pct": 0.82,
+          "healthcare_injury_share_pct": 9.21
+        },
+        "2019": {
+          "top5_death_share_pct": 76.09,
+          "top1_death_share_pct": 31.83,
+          "top5_injury_share_pct": 71.99,
+          "top1_injury_share_pct": 21.39,
+          "healthcare_death_share_pct": 1.3,
+          "healthcare_injury_share_pct": 10.79
+        },
+        "2024": {
+          "top5_death_share_pct": 78.15,
+          "top1_death_share_pct": 31.1,
+          "top5_injury_share_pct": 72.0,
+          "top1_injury_share_pct": 19.66,
+          "healthcare_death_share_pct": 1.47,
+          "healthcare_injury_share_pct": 13.9
+        },
+        "2025": {
+          "top5_death_share_pct": 73.43,
+          "top1_death_share_pct": 30.57,
+          "top5_injury_share_pct": 72.31,
+          "top1_injury_share_pct": 19.49,
+          "healthcare_death_share_pct": 2.57,
+          "healthcare_injury_share_pct": 14.25
+        }
+      },
+      "healthcare_injury_growth_2015_2024_pct": 76.2,
+      "all_injury_growth_2015_2024_pct": 16.69,
+      "non_healthcare_injury_growth_2015_2024_pct": 10.65,
+      "healthcare_injury_growth_2019_2024_pct": 39.15,
+      "all_injury_growth_2019_2024_pct": 8.05,
+      "healthcare_injuries_2020_2021": {
+        "2020_restated": 15708,
+        "2021_restated": 17121,
+        "2021_as_published": 29153,
+        "2021_covid_share_of_as_published_pct": 41.27
+      },
+      "top5_share_2015_2024_change_pp": {
+        "deaths": 0.17,
+        "injuries": 0.02
+      },
+      "healthcare_net_contribution_to_injury_increase_2015_2024": {
+        "healthcare_increase": 8159,
+        "all_increase": 19407,
+        "share_pct": 42.04
+      },
+      "healthcare_net_contribution_to_injury_increase_2019_2024": {
+        "healthcare_increase": 5308,
+        "all_increase": 10107,
+        "share_pct": 52.52
+      }
+    },
+    "R5_correction_sensitivity": {
+      "haken_2024_injuries_corrected": 7042,
+      "haken_2024_injuries_erroneous": 7504,
+      "delta": -462,
+      "delta_pct": -6.16,
+      "share_corrected_pct": 5.19,
+      "share_erroneous_pct": 5.53,
+      "growth_2020_2024_corrected_pct": 36.0,
+      "growth_2020_2024_erroneous_pct": 44.92,
+      "haken_workers_growth_pct": 22.44,
+      "all_injuries_growth_2020_2024_pct": 8.47,
+      "main_total_unchanged": true
+    },
+    "R6_2014_boundary": {
+      "2014_tertiary_deaths": 259,
+      "2014_tertiary_injuries": 52385,
+      "2014_tertiary_death_share_pct": 24.5,
+      "2015_eight_tertiary_deaths": 248,
+      "2015_eight_tertiary_injuries": 52308,
+      "2015_tertiary_death_share_pct": 25.51,
+      "note": "2014 annual file reports one aggregated tertiary industry row (no 8-way split); from 2015 the 16-industry grid is available."
+    }
+  },
+  "industry_2025_vs_2024": {
+    "製造業": {
+      "deaths_pct": -19.01,
+      "injuries_pct": -1.14
+    },
+    "鉱業": {
+      "deaths_pct": null,
+      "injuries_pct": 5.73
+    },
+    "建設業": {
+      "deaths_pct": -7.76,
+      "injuries_pct": -2.97
+    },
+    "交通運輸事業": {
+      "deaths_pct": 22.22,
+      "injuries_pct": 5.18
+    },
+    "陸上貨物運送事業": {
+      "deaths_pct": -25.93,
+      "injuries_pct": -4.05
+    },
+    "港湾運送業": {
+      "deaths_pct": 233.33,
+      "injuries_pct": -10.14
+    },
+    "林業": {
+      "deaths_pct": -19.35,
+      "injuries_pct": -8.91
+    },
+    "農業・畜産・水産業": {
+      "deaths_pct": 55.56,
+      "injuries_pct": -0.06
+    },
+    "商業": {
+      "deaths_pct": 10.91,
+      "injuries_pct": 4.94
+    },
+    "金融・広告": {
+      "deaths_pct": 100.0,
+      "injuries_pct": -10.95
+    },
+    "通信": {
+      "deaths_pct": 200.0,
+      "injuries_pct": 2.19
+    },
+    "保健衛生業": {
+      "deaths_pct": 63.64,
+      "injuries_pct": 2.25
+    },
+    "接客・娯楽": {
+      "deaths_pct": 53.85,
+      "injuries_pct": 0.97
+    },
+    "清掃・と畜": {
+      "deaths_pct": -4.35,
+      "injuries_pct": -3.31
+    },
+    "警備業": {
+      "deaths_pct": -14.29,
+      "injuries_pct": 13.03
+    },
+    "その他": {
+      "deaths_pct": -35.9,
+      "injuries_pct": -8.67
+    }
+  },
+  "notes": {
+    "correction_date": "2025-08-22 (Reiwa 7-8-22), correcting the 2024 (Reiwa 6) definitive figures",
+    "correction_stage1_label_error": "Stage 1 brief labelled the correction as 2024-08-22; the PDF says 令和7年8月22日 = 2025-08-22. Corrected in stage 2 documents and stage 1 brief.",
+    "rate_2025": "2025 rate tables not published in the frozen sources (JP H26-R6 tables end at 2024).",
+    "industry_2014": "2014 annual file reports the tertiary sector as one aggregate row; 16-industry panel starts 2015."
+  }
+}

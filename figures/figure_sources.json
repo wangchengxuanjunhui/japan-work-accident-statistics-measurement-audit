@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-30 08:08:36",
+  "dpi": 600,
+  "script": "_src/round028_japan/stage3/make_figures_jp.py",
+  "generated_script_sha256": "3534c38baadc951c02bd6267a38bd9634cc926a419b900e6d1fe3ea53ae80307",
+  "captions_file": "figure_captions.md",
+  "captions_bytes": 3725,
+  "captions_sha256": "542075754e056f489d895d3eec4293953126af315eaa07f853277068eb2e061d",
+  "source_panels": {
+    "jp_main_panel_2014_2025.csv": {
+      "bytes": 1561,
+      "sha256": "42c9b797d65dfc0a34a86ed0ca0176345338b2f328e8a7596790ff9bff4014b1"
+    },
+    "jp_rates_panel_2014_2024.csv": {
+      "bytes": 999,
+      "sha256": "537778db3085b0f5f4a344cf7ba4f8b39e604ecb221ed2342425246ba5f80194"
+    },
+    "jp_covid_and_hypothetical_panel.csv": {
+      "bytes": 280,
+      "sha256": "63fe5591f328ecf78ee7704076077b128d8f21993b1d8276a7483977b6e4ffab"
+    },
+    "jp_haken_correction_panel_2020_2024.csv": {
+      "bytes": 358,
+      "sha256": "5c3723cd2864284256bd3f3770429f3c29a309a49bdfc0af98fce1ce67a315a3"
+    },
+    "jp_external_ilostat_panel.csv": {
+      "bytes": 1611,
+      "sha256": "d7baf5f09b3d206ed8f93f2fbe1a13b0a721a70dbdabcbe63aee780ead256014"
+    },
+    "jp_industry_panel_2015_2025.csv": {
+      "bytes": 14623,
+      "sha256": "890af179171f0d56d7a6ae36d3ecc16e40bfd446d450ba17ffd2eb36fbe511ad"
+    },
+    "stage2_jp_results.json": {
+      "bytes": 28534,
+      "sha256": "bf2fb20da8439409f1f69a9033139fc3ddbc54fc575b4169a48344e13b9e4847"
+    }
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "file": "Figure1_Japan_series_covid_correction.png",
+        "bytes": 1018485,
+        "sha256": "d36ff66720f2e6e760806d5e0d61266f2b2cf6805d500f0f9e8177b52c91efa9",
+        "width_px": 4016,
+        "height_px": 6360,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure1_Japan_series_covid_correction.tif",
+        "bytes": 1758850,
+        "sha256": "95e8d145c1c95d351c4e13a200f1f5c59310b11e094ce4d362ff4fe6f960c812",
+        "width_px": 4016,
+        "height_px": 6360,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure1_source.csv",
+      "source_csv_bytes": 4855,
+      "source_csv_sha256": "cc6b3a9fc1847b2258e8f12c1bd176050d0b2f2dd1f13a3aceecc7fc4a64c0dd",
+      "source_csv_rows": 106,
+      "source_panels": [
+        "jp_main_panel_2014_2025.csv",
+        "jp_covid_and_hypothetical_panel.csv",
+        "jp_haken_correction_panel_2020_2024.csv",
+        "jp_external_ilostat_panel.csv",
+        "stage2_jp_results.json"
+      ],
+      "panels": "A deaths and injuries 2014-2025 restated vs as published in 2020-2021, B separate COVID-19 injury tables and hypothetical old-definition totals 2022-2025, C 22 August 2025 correction and dispatched-worker series 2020-2024, D overlap of the two headline series against ILOSTAT Japan 2014-2015"
+    },
+    "Figure2": {
+      "png": {
+        "file": "Figure2_Japan_rates_denominators_industry.png",
+        "bytes": 1105643,
+        "sha256": "eb04aa16db26329d8abeba73ff33100c03071d811c1dd25208cdee472df3dd7a",
+        "width_px": 4016,
+        "height_px": 6360,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure2_Japan_rates_denominators_industry.tif",
+        "bytes": 1759170,
+        "sha256": "367396695eb46380a80247d5b12f25f744d5d131d99cbe043a3edac4a48ddabd",
+        "width_px": 4016,
+        "height_px": 6360,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure2_source.csv",
+      "source_csv_bytes": 6177,
+      "source_csv_sha256": "d544ba2fd58b02f4df0ad0c459001573308f8f4ed9e7e025452130b019eb1b2c",
+      "source_csv_rows": 129,
+      "source_panels": [
+        "jp_rates_panel_2014_2024.csv",
+        "jp_industry_panel_2015_2025.csv",
+        "jp_main_panel_2014_2025.csv",
+        "stage2_jp_results.json"
+      ],
+      "panels": "A published senninritsu and dosuritsu 2014-2024, B restated injuries and implied denominators index 2014=100, C year-on-year changes in injuries and the two rates 2015-2024, D healthcare and sanitation injuries and their share 2015-2025"
+    }
+  }
+}

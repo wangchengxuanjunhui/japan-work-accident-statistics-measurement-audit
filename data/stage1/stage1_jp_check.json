@@ -1,0 +1,998 @@
+{
+  "created_at": "2026-12-30 07:08:51",
+  "n_checks": 198,
+  "n_pass": 198,
+  "n_fail": 0,
+  "checks": [
+    {
+      "id": "yearly_deaths_2014",
+      "pass": true,
+      "detail": "1057"
+    },
+    {
+      "id": "yearly_injuries_2014",
+      "pass": true,
+      "detail": "119535"
+    },
+    {
+      "id": "yearly_deaths_2015",
+      "pass": true,
+      "detail": "972"
+    },
+    {
+      "id": "yearly_injuries_2015",
+      "pass": true,
+      "detail": "116311"
+    },
+    {
+      "id": "yearly_deaths_2016",
+      "pass": true,
+      "detail": "928"
+    },
+    {
+      "id": "yearly_injuries_2016",
+      "pass": true,
+      "detail": "117910"
+    },
+    {
+      "id": "yearly_deaths_2017",
+      "pass": true,
+      "detail": "978"
+    },
+    {
+      "id": "yearly_injuries_2017",
+      "pass": true,
+      "detail": "120460"
+    },
+    {
+      "id": "yearly_deaths_2018",
+      "pass": true,
+      "detail": "909"
+    },
+    {
+      "id": "yearly_injuries_2018",
+      "pass": true,
+      "detail": "127329"
+    },
+    {
+      "id": "yearly_deaths_2019",
+      "pass": true,
+      "detail": "845"
+    },
+    {
+      "id": "yearly_injuries_2019",
+      "pass": true,
+      "detail": "125611"
+    },
+    {
+      "id": "yearly_deaths_2020",
+      "pass": true,
+      "detail": "802"
+    },
+    {
+      "id": "yearly_injuries_2020",
+      "pass": true,
+      "detail": "131156"
+    },
+    {
+      "id": "yearly_deaths_2021",
+      "pass": true,
+      "detail": "867"
+    },
+    {
+      "id": "yearly_injuries_2021",
+      "pass": true,
+      "detail": "149918"
+    },
+    {
+      "id": "yearly_deaths_2022",
+      "pass": true,
+      "detail": "774"
+    },
+    {
+      "id": "yearly_injuries_2022",
+      "pass": true,
+      "detail": "132355"
+    },
+    {
+      "id": "yearly_deaths_2023",
+      "pass": true,
+      "detail": "755"
+    },
+    {
+      "id": "yearly_injuries_2023",
+      "pass": true,
+      "detail": "135371"
+    },
+    {
+      "id": "yearly_deaths_2024",
+      "pass": true,
+      "detail": "746"
+    },
+    {
+      "id": "yearly_injuries_2024",
+      "pass": true,
+      "detail": "135718"
+    },
+    {
+      "id": "yearly_deaths_2025",
+      "pass": true,
+      "detail": "700"
+    },
+    {
+      "id": "yearly_injuries_2025",
+      "pass": true,
+      "detail": "135333"
+    },
+    {
+      "id": "industry_sum_deaths_2014",
+      "pass": true,
+      "detail": "1057"
+    },
+    {
+      "id": "industry_sum_injuries_2014",
+      "pass": true,
+      "detail": "119535"
+    },
+    {
+      "id": "industry_sum_deaths_2024",
+      "pass": true,
+      "detail": "746"
+    },
+    {
+      "id": "industry_sum_injuries_2024",
+      "pass": true,
+      "detail": "135718"
+    },
+    {
+      "id": "industry_sum_deaths_2025",
+      "pass": true,
+      "detail": "700"
+    },
+    {
+      "id": "industry_sum_injuries_2025",
+      "pass": true,
+      "detail": "135333"
+    },
+    {
+      "id": "jp14_tertiary_deaths_259",
+      "pass": true,
+      "detail": "259"
+    },
+    {
+      "id": "jp14_tertiary_injuries_52385",
+      "pass": true,
+      "detail": "52385"
+    },
+    {
+      "id": "jp24_deaths_建設業_232",
+      "pass": true,
+      "detail": "232"
+    },
+    {
+      "id": "jp24_deaths_製造業_142",
+      "pass": true,
+      "detail": "142"
+    },
+    {
+      "id": "jp24_deaths_陸上貨物運送事業_108",
+      "pass": true,
+      "detail": "108"
+    },
+    {
+      "id": "jp24_deaths_商業_55",
+      "pass": true,
+      "detail": "55"
+    },
+    {
+      "id": "jp24_deaths_保健衛生業_11",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "id": "jp25_deaths_建設業_214",
+      "pass": true,
+      "detail": "214"
+    },
+    {
+      "id": "jp25_deaths_製造業_115",
+      "pass": true,
+      "detail": "115"
+    },
+    {
+      "id": "jp25_deaths_陸上貨物運送事業_80",
+      "pass": true,
+      "detail": "80"
+    },
+    {
+      "id": "jp25_deaths_商業_61",
+      "pass": true,
+      "detail": "61"
+    },
+    {
+      "id": "jp25_deaths_保健衛生業_18",
+      "pass": true,
+      "detail": "18"
+    },
+    {
+      "id": "jp24_injuries_製造業_26676",
+      "pass": true,
+      "detail": "26676"
+    },
+    {
+      "id": "jp24_injuries_商業_22039",
+      "pass": true,
+      "detail": "22039"
+    },
+    {
+      "id": "jp24_injuries_保健衛生業_18867",
+      "pass": true,
+      "detail": "18867"
+    },
+    {
+      "id": "jp24_injuries_陸上貨物運送事業_16292",
+      "pass": true,
+      "detail": "16292"
+    },
+    {
+      "id": "jp24_injuries_建設業_13849",
+      "pass": true,
+      "detail": "13849"
+    },
+    {
+      "id": "jp25_injuries_製造業_26371",
+      "pass": true,
+      "detail": "26371"
+    },
+    {
+      "id": "jp25_injuries_商業_23128",
+      "pass": true,
+      "detail": "23128"
+    },
+    {
+      "id": "jp25_injuries_保健衛生業_19291",
+      "pass": true,
+      "detail": "19291"
+    },
+    {
+      "id": "jp25_injuries_陸上貨物運送事業_15632",
+      "pass": true,
+      "detail": "15632"
+    },
+    {
+      "id": "jp25_injuries_建設業_13437",
+      "pass": true,
+      "detail": "13437"
+    },
+    {
+      "id": "jp25_injuries_林業_1063",
+      "pass": true,
+      "detail": "1063"
+    },
+    {
+      "id": "jp23_strict_conformance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "jp23_openpyxl_cannot_read",
+      "pass": true,
+      "detail": "openpyxl sheets>0=False"
+    },
+    {
+      "id": "jp23_strict_parsed_755_135371",
+      "pass": true,
+      "detail": "(755, 135371)"
+    },
+    {
+      "id": "covid_gap_2020_deaths_18",
+      "pass": true,
+      "detail": "18"
+    },
+    {
+      "id": "covid_gap_2020_injuries_6041",
+      "pass": true,
+      "detail": "6041"
+    },
+    {
+      "id": "covid_gap_2021_deaths_89",
+      "pass": true,
+      "detail": "89"
+    },
+    {
+      "id": "covid_gap_2021_injuries_19332",
+      "pass": true,
+      "detail": "19332"
+    },
+    {
+      "id": "covid_gap_2021_share_14.80",
+      "pass": true,
+      "detail": "14.8"
+    },
+    {
+      "id": "covid_gap_2020_share_4.83",
+      "pass": true,
+      "detail": "4.83"
+    },
+    {
+      "id": "covid_table_r5_33637_r4_155989",
+      "pass": true,
+      "detail": "[33637, 155989, -122352]"
+    },
+    {
+      "id": "covid_table_r6_15196_r5_33637",
+      "pass": true,
+      "detail": "[15196, 33637, -18441]"
+    },
+    {
+      "id": "covid_table_r7_4987_r6_15196",
+      "pass": true,
+      "detail": "[4987, 15196, -10209]"
+    },
+    {
+      "id": "hyp_2022_288344",
+      "pass": true,
+      "detail": "288344"
+    },
+    {
+      "id": "hyp_2024_150914",
+      "pass": true,
+      "detail": "150914"
+    },
+    {
+      "id": "hyp_2025_140320",
+      "pass": true,
+      "detail": "140320"
+    },
+    {
+      "id": "besshi_has_deaths_injuries",
+      "pass": true,
+      "detail": "['deaths', 'injuries']"
+    },
+    {
+      "id": "besshi_deaths_series_2015_2024",
+      "pass": true,
+      "detail": "[972, 928, 978, 909, 845, 784, 778, 774, 755, 746]"
+    },
+    {
+      "id": "besshi_injuries_series_2015_2024",
+      "pass": true,
+      "detail": "[116311, 117910, 120460, 127329, 125611, 125115, 130586, 132355, 135371, 135718]"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2015",
+      "pass": true,
+      "detail": "(972, 972)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2015",
+      "pass": true,
+      "detail": "(116311, 116311)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2016",
+      "pass": true,
+      "detail": "(928, 928)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2016",
+      "pass": true,
+      "detail": "(117910, 117910)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2017",
+      "pass": true,
+      "detail": "(978, 978)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2017",
+      "pass": true,
+      "detail": "(120460, 120460)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2018",
+      "pass": true,
+      "detail": "(909, 909)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2018",
+      "pass": true,
+      "detail": "(127329, 127329)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2019",
+      "pass": true,
+      "detail": "(845, 845)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2019",
+      "pass": true,
+      "detail": "(125611, 125611)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2020",
+      "pass": true,
+      "detail": "(784, 784)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2020",
+      "pass": true,
+      "detail": "(125115, 125115)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2021",
+      "pass": true,
+      "detail": "(778, 778)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2021",
+      "pass": true,
+      "detail": "(130586, 130586)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2022",
+      "pass": true,
+      "detail": "(774, 774)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2022",
+      "pass": true,
+      "detail": "(132355, 132355)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2023",
+      "pass": true,
+      "detail": "(755, 755)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2023",
+      "pass": true,
+      "detail": "(135371, 135371)"
+    },
+    {
+      "id": "besshi_deaths_eq_restated_2024",
+      "pass": true,
+      "detail": "(746, 746)"
+    },
+    {
+      "id": "besshi_injuries_eq_restated_2024",
+      "pass": true,
+      "detail": "(135718, 135718)"
+    },
+    {
+      "id": "besshi_industry_sum_deaths_2015",
+      "pass": true,
+      "detail": "(972, 972)"
+    },
+    {
+      "id": "besshi_industry_sum_injuries_2015",
+      "pass": true,
+      "detail": "(116311, 116311)"
+    },
+    {
+      "id": "besshi_death_製造業_2015",
+      "pass": true,
+      "detail": "160"
+    },
+    {
+      "id": "besshi_death_鉱業_2015",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "id": "besshi_death_建設業_2015",
+      "pass": true,
+      "detail": "327"
+    },
+    {
+      "id": "besshi_death_交通運輸事業_2015",
+      "pass": true,
+      "detail": "22"
+    },
+    {
+      "id": "besshi_death_陸上貨物運送事業_2015",
+      "pass": true,
+      "detail": "125"
+    },
+    {
+      "id": "besshi_death_港湾運送業_2015",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "id": "besshi_death_林業_2015",
+      "pass": true,
+      "detail": "38"
+    },
+    {
+      "id": "besshi_death_商業_2015",
+      "pass": true,
+      "detail": "92"
+    },
+    {
+      "id": "besshi_death_金融・広告_2015",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "id": "besshi_death_通信_2015",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "id": "besshi_death_保健衛生業_2015",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "id": "besshi_death_接客・娯楽_2015",
+      "pass": true,
+      "detail": "14"
+    },
+    {
+      "id": "besshi_death_清掃・と畜_2015",
+      "pass": true,
+      "detail": "41"
+    },
+    {
+      "id": "besshi_death_警備業_2015",
+      "pass": true,
+      "detail": "29"
+    },
+    {
+      "id": "besshi_death_その他_2015",
+      "pass": true,
+      "detail": "54"
+    },
+    {
+      "id": "besshi_industry_sum_deaths_2024",
+      "pass": true,
+      "detail": "(746, 746)"
+    },
+    {
+      "id": "besshi_industry_sum_injuries_2024",
+      "pass": true,
+      "detail": "(135718, 135718)"
+    },
+    {
+      "id": "besshi_death_製造業_2024",
+      "pass": true,
+      "detail": "142"
+    },
+    {
+      "id": "besshi_death_鉱業_2024",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "id": "besshi_death_建設業_2024",
+      "pass": true,
+      "detail": "232"
+    },
+    {
+      "id": "besshi_death_交通運輸事業_2024",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "id": "besshi_death_陸上貨物運送事業_2024",
+      "pass": true,
+      "detail": "108"
+    },
+    {
+      "id": "besshi_death_港湾運送業_2024",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "id": "besshi_death_林業_2024",
+      "pass": true,
+      "detail": "31"
+    },
+    {
+      "id": "besshi_death_商業_2024",
+      "pass": true,
+      "detail": "55"
+    },
+    {
+      "id": "besshi_death_金融・広告_2024",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "id": "besshi_death_通信_2024",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "id": "besshi_death_保健衛生業_2024",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "id": "besshi_death_接客・娯楽_2024",
+      "pass": true,
+      "detail": "13"
+    },
+    {
+      "id": "besshi_death_清掃・と畜_2024",
+      "pass": true,
+      "detail": "46"
+    },
+    {
+      "id": "besshi_death_警備業_2024",
+      "pass": true,
+      "detail": "28"
+    },
+    {
+      "id": "besshi_death_その他_2024",
+      "pass": true,
+      "detail": "39"
+    },
+    {
+      "id": "teisei_dated_20250822",
+      "pass": true,
+      "detail": "correction dated Aug 2025"
+    },
+    {
+      "id": "teisei_says_republished",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teisei_has_7042_and_7504",
+      "pass": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "id": "teisei_has_14_and_13",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teisei_haken_delta_462",
+      "pass": true,
+      "detail": "462"
+    },
+    {
+      "id": "teisei_haken_pct_6.16",
+      "pass": true,
+      "detail": "-6.16"
+    },
+    {
+      "id": "teisei_haken_series_injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teisei_haken_worker_numbers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teisei_zheng_before_wu",
+      "pass": true,
+      "detail": "(1198, 2423)"
+    },
+    {
+      "id": "teisei_4692_4690",
+      "pass": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "id": "teisei_4692_in_zheng_block",
+      "pass": true,
+      "detail": "(1194, 1552)"
+    },
+    {
+      "id": "teisei_main_totals_unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teisei_correction_item_count_9",
+      "pass": true,
+      "detail": "listed on cover"
+    },
+    {
+      "id": "besshi_b8_has_7042",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "id": "besshi_b8_has_14",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "besshi_b9_covid_15196",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sen_2014_2.2773",
+      "pass": true,
+      "detail": "2.2773"
+    },
+    {
+      "id": "sen_2020_2.2227",
+      "pass": true,
+      "detail": "2.2227"
+    },
+    {
+      "id": "sen_2021_2.3199",
+      "pass": true,
+      "detail": "2.3199"
+    },
+    {
+      "id": "sen_2022_2.3224",
+      "pass": true,
+      "detail": "2.3224"
+    },
+    {
+      "id": "sen_2023_2.3588",
+      "pass": true,
+      "detail": "2.3588"
+    },
+    {
+      "id": "sen_2024_2.3481",
+      "pass": true,
+      "detail": "2.3481"
+    },
+    {
+      "id": "sen_2024_change_-0.45",
+      "pass": true,
+      "detail": "-0.45"
+    },
+    {
+      "id": "dos_2014_1.1170",
+      "pass": true,
+      "detail": "1.117"
+    },
+    {
+      "id": "dos_2020_1.1583",
+      "pass": true,
+      "detail": "1.1583"
+    },
+    {
+      "id": "dos_2021_1.2123",
+      "pass": true,
+      "detail": "1.2123"
+    },
+    {
+      "id": "dos_2022_1.2103",
+      "pass": true,
+      "detail": "1.2103"
+    },
+    {
+      "id": "dos_2023_1.2259",
+      "pass": true,
+      "detail": "1.2259"
+    },
+    {
+      "id": "dos_2024_1.2371",
+      "pass": true,
+      "detail": "1.2371"
+    },
+    {
+      "id": "dos_2024_change_+0.91",
+      "pass": true,
+      "detail": "0.91"
+    },
+    {
+      "id": "rates_print_round_2.35_1.24",
+      "pass": true,
+      "detail": "(2.35, 1.24)"
+    },
+    {
+      "id": "sen_note_source_labour_force",
+      "pass": true,
+      "detail": " 業種別死傷年千人率（休業４日以上）の推移　平成24年～令和６年  年 全産業 製造業 鉱業 建設業 運輸業 林業 商業 金融業 通信・郵便業 教育研究業 保健"
+    },
+    {
+      "id": "dos_note_source_labour_force",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "dos_note_industry_class_differs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "dos_note_covid_excluded_r2_r6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sen_note_2011_earthquake",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sen_note_industry_class_differs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "dos_note_1000000_hours",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "shuukei_death_report_def",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "shuukei_shishobyo_report_23",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "shuukei_kakutei_next_april",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "shuukei_stale_date_h31",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_1057",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_972",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_928",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_978",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_909",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_845",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_784",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_778",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_774",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_755",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_deaths_746",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_119535",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_116311",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_117910",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_120460",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_127329",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_125611",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_125115",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_130586",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_132355",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_135371",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_injuries_135718",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_death_rate_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_death_dosu_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_60plus_dosu_2.41",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_foreign_6244",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_definition_rates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "sankou_definition_dosu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "note_covid_excl_jp_22-16.xlsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "note_covid_excl_jp_24-16.xlsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "note_covid_excl_jp_25-16.xlsx",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

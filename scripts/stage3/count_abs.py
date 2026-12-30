@@ -1,0 +1,9 @@
+﻿import re
+abs_txt = """**Background** Japan's Ministry of Health, Labour and Welfare (MHLW) publishes annual work accident statistics that inform prevention and international reporting. We audited whether the 2014-2025 series is internally consistent and comparable.
+
+**Methods** Measurement audit of aggregate official statistics using 22 frozen official files (annual workbooks, rate tables, correction notice, definitions) and three ILOSTAT series. We compared editions, industry tables and rate denominators, quantified the COVID-19 definitional break and the 2025 correction, and checked whether deaths and injuries overlap.
+
+**Results** Deaths fell from 1,057 in 2014 to 746 in 2024 (-29.42%) and 700 in 2025 (-6.17%). Injuries (4 or more days of absence, deaths included) rose from 119,535 to 135,718 (+13.54%) and reached 135,333 in 2025 (-0.28%). In 2020 and 2021, published values included COVID-19 accidents: gaps of 18 and 89 deaths and 6,041 (4.83%) and 19,332 (14.80%) injuries were removed by restatement from 2022 onward. Separate COVID-19 tables in 2022-2025 equalled 117.86% to 3.68% of headline injuries. ILOSTAT non-fatal cases equalled headline injuries minus deaths. The 22 August 2025 correction lowered 2024 dispatched-worker injuries from 7,504 to 7,042 (-6.16%) and raised deaths from 13 to 14, leaving headline totals unchanged. Implied denominators rose 10.11% (workers) and 2.52% (hours) in 2014-2024, so rates rose 3.11% and 10.75%. Healthcare injuries grew 76.20% and contributed 42.04% of the net increase.
+
+**Conclusions** Users should state the COVID-19 scope for 2020-2021, avoid adding deaths to injuries, treat 2022-2025 COVID-19 tables as a separate series, use corrected 2024 dispatched-worker figures, and report rate denominators."""
+print(len(re.findall(r"\S+", abs_txt)))

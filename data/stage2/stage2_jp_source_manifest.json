@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-12-30 07:18:41",
+  "purpose": "Stage-2 external comparison for round-028 candidate 1 Japan MHLW work-accident audit",
+  "files": {
+    "INJ_FATL_SEX_MIG_NB_A": {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_FATL_SEX_MIG_NB_A&type=label&format=.csv",
+      "desc": "ILOSTAT: Cases of fatal occupational injury by sex and migrant status (counts)",
+      "action": "reused_frozen_cache",
+      "bytes": 2647677,
+      "sha256": "9dca77568ffaee57bf8907ea568e9c224b950cf7b69568c231e9767d686aa39d",
+      "retrieved_date": "2026-12-30"
+    },
+    "INJ_NFTL_SEX_MIG_NB_A": {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_NFTL_SEX_MIG_NB_A&type=label&format=.csv",
+      "desc": "ILOSTAT: Cases of non-fatal occupational injury by sex and migrant status (counts)",
+      "action": "reused_frozen_cache",
+      "bytes": 3014354,
+      "sha256": "7ff02d7efb160723dbdf97a0141239c40a699b250909f1c5fa67b668e08e7a9a",
+      "retrieved_date": "2026-12-30"
+    },
+    "INJ_FATL_SEX_MIG_RT_A": {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_FATL_SEX_MIG_RT_A&type=label&format=.csv",
+      "desc": "ILOSTAT: Fatal occupational injuries per 100'000 workers by sex and migrant status (rates)",
+      "action": "reused_frozen_cache",
+      "bytes": 1672418,
+      "sha256": "3f5655dc5ed99cd77d0b6fd8e0fd39571e5a54fecb1ad237eb726c48081960fc",
+      "retrieved_date": "2026-12-30"
+    }
+  },
+  "stage1_manifest": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-日本劳动灾害统计测量审计\\stage1_jp_source_manifest.json",
+    "bytes": 5274,
+    "sha256": "2cda9f0738fcfd9c5f648108d80990077da6312ea0886b6c59fc357249a139c9"
+  }
+}
